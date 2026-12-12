@@ -18,6 +18,8 @@ We distinguish three predicates.
 
 [Caro, Sebő and Tarsi (1996), §§2.2–2.3 and p. 155](https://pagesperso.g-scop.grenoble-inp.fr/~seboa/sebo_files/papers/jalg96cst.pdf) ask about recognizing greedily matchable hypergraphs without a rank bound. Their definitions of greedy and matchable yield Q if read together literally. The perfect-coverage reasoning in §2.3 motivates P. [Beckenbach (2019), Chapter 4, p. 92 and §4.2.3](https://doi.org/10.17169/refubium-2157) uses the extension interpretation and records the unbounded case as open. We make no inference about author intent.
 
+[Their Theorem 2.4, p. 144](https://pagesperso.g-scop.grenoble-inp.fr/~seboa/sebo_files/papers/jalg96cst.pdf#page=8) already gives coNP-completeness for greedy clique factorization when the clique size is input. As they point out, listing all such cliques of a graph may take exponential space. Our reduction outputs the hyperedges explicitly in polynomial time.
+
 On a uniform host the two predicates P and Q coincide. A perfect matching is maximal, and the number of vertices covered equals the common edge size times the matching size. With no edges the only maximal matching is empty, so both predicates hold exactly when there are no vertices. For mixed sizes, the edges $\{a\}$ and $\{a,b\}$ on two vertices satisfy Q and fail P. Conversely, $\{a\},\{b\},\{a,b\}$ on the same vertices satisfy P and fail Q. The vertex set matters, including isolated vertices. Complexity refers to deterministic polynomial-time many-one reductions.
 
 ## 2. Main theorem
@@ -57,7 +59,7 @@ In particular, writing $S$ for the number of satisfying assignments, the respect
 
 ### 2.2. A polynomial uniform partite realization
 
-A **part** consists of $N$ distinct tokens. Each token is specified by the block of labels incident with it. Within one part the blocks partition the labels. The support of each label therefore has exactly one token in every part. Tokens with the same block in different parts remain distinct.
+A **part** consists of $N$ distinct tokens. Each token is specified by the block of labels incident with it. Within one part the blocks partition the labels. The support of each label therefore has exactly one token in every part. Tokens with the same block in different parts remain distinct. For example all zero-shift clause parts have identical block patterns. We impose no restriction on incidence twins.
 
 **Clause parts.** For every row $h$ and shift $d\in\{0,\ldots,b-1\}$ create a part. Its first $n$ blocks are the variable pairs. Its other $b$ blocks are columns. Send slot $a$ of row $h$ to column $(a+d)\bmod b$ and every other row's slot $a$ to column $a$. Send the whole slot together. Varying the shift aligns any prescribed pair of slots from different rows.
 
@@ -90,9 +92,11 @@ Every marker is in such a matching using its own row. Every filler can also be i
 
 A clique is strong if it meets every maximal independent set. [Hujdurović, Milanič and Ries (2019), *Detecting strong cliques*, Table 1 and concluding discussion](https://arxiv.org/pdf/1808.08817#page=19) record the complexity of Strong Clique Edge Cover, also called general partitionability, as open. The question asks whether every edge lies in a strong clique. It differs from testing all maximal cliques, and from verifying a supplied vertex partition.
 
+This also explains a representation problem implicit in Theorem 1. Take the intersection graph of the supplied nonempty hyperedges, assigning each graph vertex its corresponding hyperedge on the declared ground set. By the [general partition definition](https://arxiv.org/pdf/1505.05683#page=3), this supplied representation is valid exactly when P holds. Indeed maximal independent sets are maximal matchings, and partitioning the ground set means covering it, including any isolated tokens. If the graph is also supplied, equality with the intersection graph is polynomial to check. Theorem 1 thus gives coNP-completeness for verifying a supplied representation. Theorem 2 asks whether a graph admits **any** such representation.
+
 **Theorem 2.** Recognition of general partition graphs is coNP-hard.
 
-**Proof.** Take the same conflict graph with two disjoint clauses $j,k$. For an unsatisfiable formula, every maximal independent set corresponds to a perfect matching. Hence the labels at every token form a strong clique. Every graph edge lies in at least one such block.
+**Proof.** Take the same conflict graph with two variable-disjoint clauses $j,k$. For the marker argument it suffices that the two clauses share no signed literal. For an unsatisfiable formula, every maximal independent set corresponds to a perfect matching. Hence the labels at every token form a strong clique. Every graph edge lies in at least one such block.
 
 For a satisfying assignment, its literal labels form a maximal independent set. The two markers $M_j,M_k$ are adjacent. No literal is adjacent to both, so every clique through this graph edge misses the assignment. No such clique is strong. $\square$
 
@@ -106,13 +110,13 @@ This is a short consequence of the earlier graph construction. In fact the posit
 
 **Proof.** Existence of a perfect matching is in NP. Unequal maximal cardinalities can be certified by two maximal matchings, so equality belongs to coNP.
 
-Use [Exact Cover by 3-Sets (X3C)](https://courses.cs.vt.edu/cs5114/spring2010/npcomplete.pdf) paired with the three-distinct-variable 3-UNSAT language of §2. This product is DP-complete by the [standard product construction](https://link.springer.com/article/10.1007/s41965-022-00095-5). For completeness, given any intersection of an NP and a coNP language, reduce the same input to X3C for the first membership and to 3-UNSAT for the second.
+Use Exact Cover by 3-Sets (X3C, Garey and Johnson, *Computers and Intractability*, 1979, problem SP2) paired with the three-distinct-variable 3-UNSAT language of §2. This product is DP-complete by the same argument as SAT–UNSAT in [Papadimitriou and Yannakakis (1984)](https://doi.org/10.1016/0022-0000%2884%2990068-0). For completeness, given any intersection of an NP and a coNP language, reduce the same input to X3C for the first membership and to 3-UNSAT for the second.
 
 For the X3C instance let the ground set have $3q$ elements and the explicit list have $h$ triples. Retain all ground elements, including isolates. For each triple $T_i$ add a private vertex $p_i$ and the two edges $\{p_i\}$ and $\{p_i\}\cup T_i$. Every maximal matching contains exactly one edge per private vertex since an unused private vertex always permits its singleton. Thus all maximal sizes agree. Conversely, any pairwise disjoint selection of triples gives a maximal matching by using its private extensions and taking the singleton at every remaining index. It covers the ground elements if and only if the selected triples form an exact cover. Even repeated triples create distinct private edges. This component has $3q+h$ vertices and $2h$ edges.
 
 Take the disjoint union with the uniform construction for the second instance. On disjoint unions, maximal matchings are precisely unions of maximal matchings of the components, and perfect coverage holds componentwise. The uniform component always has a perfect matching. The private-vertex component always has equal maximal sizes. In particular $h+N$ always occurs in the union and $h+n$ occurs precisely for a satisfiable formula. The two sizes are distinct since $n\ge4$. No other size occurs. Thus Q is true exactly when both source answers are yes. $\square$
 
-Theorem 3 concerns the literal conjunction Q. Any fixed-rank algorithm for the perfection-of-every-maximal-matching interpretation must be applied with care to Q. Even rank four already allows the X3C construction.
+Theorem 3 concerns the literal conjunction Q. Any fixed-rank algorithm for the perfection-of-every-maximal-matching interpretation must be applied with care to Q. The X3C component alone proves NP-hardness of Q at rank at most four. Thus a polynomial algorithm for Q at that rank would imply P = NP in complexity-class notation. The proof of DP-hardness here uses unbounded rank.
 
 ## 5. Where the local algorithm applies
 

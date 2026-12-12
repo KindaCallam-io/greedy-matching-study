@@ -4,6 +4,10 @@
 
 The baseline was [commit f9d981f](https://github.com/KindaCallam-io/greedy-matching-study/commit/f9d981fb2904fc51d435c22ded9112b26a169241). Separate reviewers received isolated snapshots. The review below distinguishes failures of stronger statements from counterexamples to the proposed results. The changes and new checks belong to this revision.
 
+Two independent AI reviewers, GPT-6.3 Astra and Claude Fable, reported no counterexample to the three stated theorems in the baseline. Both identified the same error in the description of the formal layout. Fable also identified the need to distinguish the explicit input from Caro, Sebő and Tarsi’s Theorem 2.4 and the supplied representation from graph recognition. The revised paper and literature notes address both distinctions.
+
+Fable reported reconstructing the incidence construction directly from the paper for 465 formulas, including 13 unsatisfiable instances with varied cores, and separately testing strong cliques on 400 random inputs. Those counts are reviewer reports. The replay instructions below cover the bundled suites only.
+
 ## What failed
 
 1. **The old explanation of the Lean layout was wrong.** In the row $(1,2,3)$ with variable 4 absent, the old note suggested fixing an ignored coordinate at the marker. But `Layout.choose` requires a token whose coordinate names the filler pair for 4. [Shift.lean](verification/Shift.lean) proves the obstruction in `Core.fixed_marker_fails`. The corrected naming uses the original slot at index $t$ in every row for both signs. It changes no incidence. `Core.Rows.build` proves the layout properties under explicit slot-table assumptions.
