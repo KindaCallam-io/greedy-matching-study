@@ -7,6 +7,7 @@
 * [Six decision problems](SIX.md) collects the classification, prior results and the DP argument for partition existence.
 * [Initial arguments](RESULTS.md) proves the restricted cases and the rank upper bound. It also covers equistability, strong equistability and the triangle condition.
 * [The main reduction](GATE.md) gives the matching lower bound for edge coverage, then a vertex variant. The strongest claim allows a universal vertex and at most one uncovered edge. Even in the negative case every vertex of the edge construction lies in a strong clique.
+* [Triangle condition](TRIANGLE.md) gives a short proof addressing Conjecture 1 of Kloks, Lee, Liu and Müller, with a separate discussion of priority.
 * [Interactive cases](coverage.html) is a self-contained offline page. Download it and open it locally to compare the four recorded experiments.
 
 The [original matching pre-release](https://github.com/KindaCallam-io/greedy-matching-study/releases/tag/v0.1.0-draft.1) contains only the earlier three results. This separate branch extends the second one. All statements in the earlier draft about limits of its proof refer to that draft.
@@ -19,7 +20,7 @@ For the reverse direction, each possible rejecting computation produces a graph.
 
 ## Replay
 
-We tested Python 3.12.1 with NetworkX 3.3. NetworkX is the only third-party Python package required. Run these from this directory with assertions enabled. The first command runs all five follow-up suites in a temporary copy. The second adds the proof replay using the [same tools as the original release](../verification/README.md#replay), including Lean 4.36.0.
+We tested Python 3.12.1 with NetworkX 3.3. NetworkX is the only third-party Python package required. Run these from this directory with assertions enabled. The first command runs all six follow-up suites in a temporary copy. The second adds the proof replay using the [same tools as the original release](../verification/README.md#replay), including Lean 4.36.0.
 
 ```sh
 python3 -B replay.py
@@ -34,6 +35,7 @@ To examine a single suite run its script directly. To regenerate the Lean export
 | [test_base.py](test_base.py) · [log](base.log) | Explicit outcome sets and partition operations through nine variables. Full adjacency and maximal cliques checked on one four-variable and two seven-variable bases. The nine-variable case checks partitions without building the graph. |
 | [test_six.py](test_six.py) · [log](six.log) | All 1,252 nonempty graph atlas inputs through seven vertices, 510 signed-clause graphs, a broken padding control and palette tests for 3–6 colours. |
 | [verify.py](verify.py) · [log](tests.log) | Perfect graph equations, triangle and weight conditions, holes and antiholes, robust colourings, including negative controls. |
+| [test_triangle.py](test_triangle.py) · [log](triangle.log) | Direct triangle-condition checks on 161,168 maximal independent sets of 266 padded graphs, including three unsatisfiable instances. |
 | [extra.py](extra.py) · [log](extra.log) | A fractional test that accepts all 6,625 edges of a graph with no strong clique, plus existence, single-edge and composition checks. |
 
 ### What the large count means
@@ -47,5 +49,7 @@ The test enumerates the actual maximal cliques of $H$ with NetworkX and enforces
 The [Lean log](lean.log) reports 738 declarations in this separate export. [Consequences.lean](Consequences.lean) treats the triangle obstruction under the earlier layout assumptions. [Colour.lean](Colour.lean) treats the fibre and layer constraints abstractly. [Gate.lean](Gate.lean) proves the marked prescription given the base partition assumptions and copy equations, the three-position choice lemma, and the final logical equivalence given uniqueness of the truthful transcript. The construction of the base partitions, the full auxiliary pair analysis, classifications of maximal cliques, reductions, bit complexity and complexity theorems are written proofs. The checks do not formalize the article end to end.
 
 An independent GPT-6.3 Astra review of the arguments reported no counterexample and identified ambiguities about equal event supports and wheel size. It also supplied the all-edge fractional counterexample, a nonrobust colouring example and the missing-sign control. We have incorporated those findings. The original edge construction used at least seven variables. The present version uses $w=\min(6,n)$ for $n\ge4$. An unwanted three-coordinate piece can still be split and the last-test reordering works at the effective cap. This relaxation is unnecessary for hardness and enables smaller direct experiments. The bundled tests exercise it. Review of an argument does not certify subsequent edits or the code.
+
+A second independent AI reviewer, Claude Fable, examined the earlier seven-variable-minimum version of the edge argument (§§1–6) and the initial seven sections of RESULTS. It reported no fatal issue. Its checks of the base lemmas were by hand. Its separate toy-base search exhausted pairs on the two smaller graphs and sampled pairs on the larger two. The exceptional negative pair was resolved by decomposition after a direct search did not finish. We clarified the mixed partition, pair types and simulated paths. This report does not cover the entire later branch, including the four-variable relaxation, vertex variant, six-problem synthesis or subsequent edits. Neither review establishes novelty or constitutes external peer review.
 
 Priority is unverified. The literature links identify dependencies and specific published questions. In particular, partition existence follows by combining prior ingredients. [SIX, §1](SIX.md#1-general-graphs-and-localizability) discusses a table entry that appears inconsistent with its cited theorem. Corrections and earlier references are welcome.

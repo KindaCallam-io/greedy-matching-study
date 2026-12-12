@@ -70,9 +70,11 @@ EC holds on a disjoint union exactly when it holds on each component. A clique t
 
 For the upper bound, compute the rank $d$ of the augmented rows from §2. The predicate that rank is at least $k$ is in NP by guessing $k$ maximal stable sets and checking independence of their augmented vectors over the rationals. Binary search between 0 and $n+1$ needs $O(\log n)$ queries. One last NP query guesses $d$ linearly independent augmented rows and, for each graph edge, a clique through it hitting all guessed sets. Any clique hits a stable set at most once, so every such hit gives an exact equation. Since the guessed rows span, the equations hold for every maximal stable set. Conversely, a true cover passes on any basis. Exact rank computations on these binary matrices have polynomial bit complexity. This proves membership in $\Theta_2^P=P^{NP[O(\log n)]}$.
 
-The DP lower bound alone leaves a gap. [The companion proof](GATE.md) proposes a matching lower bound using a separate construction.
+Combining this upper bound with [the rejecting-path construction](GATE.md#6-from-the-disjunction-to-the-exact-bound) gives the proposed $\Theta_2^P$-completeness result.
 
 ## 5. Three recognition consequences
+
+The triangle condition here is exactly the one in [Kloks, Lee, Liu and Müller, §5, Conjecture 1 (2003)](https://doi.org/10.1007/978-3-540-39890-5_24). [A short note with a direct proof](TRIANGLE.md) explains how the padded construction addresses this conjecture. Priority has not been established.
 
 By [Boros, Gurvich and Milanič, Theorems 2.1, 2.2 and 3.2](https://arxiv.org/pdf/1505.05683#page=3), general partition graphs are strongly equistable, strongly equistable graphs are equistable, and equistable graphs satisfy the triangle condition. The two sides of §1 therefore separate all three intermediate decision problems. Each is coNP-hard on weakly chordal graphs. A maximal stable set and an offending edge directly certify failure of the triangle condition.
 
@@ -100,7 +102,7 @@ These are positive since $q_i\le2$ and $s_i\ge3$. At any untouched vertex the su
 
 ## 7. An exact classification for two related problems
 
-**Proposed theorem.** On unrestricted graphs, deciding whether there is a strong clique is $\Theta_2^P$-complete. So is deciding whether **one specified edge** lies in a strong clique. The latter is also a special case of Strong Clique Extension. This does not resolve EC, which requires simultaneous coverage of all edges.
+**Proposed theorem.** On unrestricted graphs, deciding whether there is a strong clique is $\Theta_2^P$-complete. So is deciding whether **one specified edge** lies in a strong clique. The latter is also a special case of Strong Clique Extension. EC requires a covering family for all edges. [Its separate proof](GATE.md) uses a different construction.
 
 **Upper bound.** In the last NP query of §4, guess one clique, requiring any specified vertices to belong to it. The basis argument is unchanged. It also works for an arbitrary specified clique.
 
@@ -116,4 +118,4 @@ Take any deterministic polynomial-time machine using at most $O(\log n)$ adaptiv
 
 **One specified edge.** Completely join the input to a fresh $K_2$ and mark its edge. A strong clique must contain both new universal vertices, since each forms a maximal stable singleton. Its restriction to the original nonempty graph must hit every old maximal stable set. Conversely adjoining the universal pair to any old strong clique works. This proves the specified-edge claim even for two universal endpoints, and completeness for Strong Clique Extension.
 
-**Why EC needs a separate construction.** EC acts as AND on disjoint union. Replacing the last disjunction in this proof by disjoint union for EC would reverse its required behavior. Neither a hardness proof at $\Theta_2^P$ nor a DP upper bound for EC follows from this composition. [GATE.md](GATE.md) uses rejecting transcripts and a different disjunction.
+**Why EC needs a separate construction.** EC acts as AND on disjoint union. Replacing the last disjunction in this proof by disjoint union for EC would reverse its required behavior. This composition by itself only classifies existence and extension. [GATE.md](GATE.md) uses rejecting transcripts and a different disjunction.

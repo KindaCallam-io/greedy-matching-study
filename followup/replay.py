@@ -37,6 +37,7 @@ def main():
             ("test_gate", "gate"),
             ("test_base", "base"),
             ("test_six", "six"),
+            ("test_triangle", "triangle"),
             ("extra", "extra"),
             ("verify", "tests"),
         ]:

@@ -1,0 +1,1 @@
+Direct triangle checks {'all_edges_pass': 110208, 'graphs': 266, 'marker_failures': 50960, 'sat': 263, 'sets': 161168, 'unsat': 3}
