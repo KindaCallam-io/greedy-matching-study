@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>When a maximal matching stops early</title>
+<title>Research draft · When a maximal matching stops early</title>
 <style>
 :root{color-scheme:light dark;--ink:var(--color-text-primary,light-dark(#152430,#f0f1f3));--soft:var(--color-text-secondary,light-dark(#4d5d64,#c0c8ce));--paper:var(--color-background-primary,light-dark(#fff,#171b1f));--field:var(--color-background-secondary,light-dark(#f1f3f5,#252a30));--rule:var(--color-border-secondary,light-dark(#ccd4da,#475159));--blue:light-dark(#135d87,#78c6f1);--green:light-dark(#076350,#79d9b7);--orange:light-dark(#8a451a,#ffbf85)}
 *{box-sizing:border-box;min-width:0}body,h1,h2,p,figure{margin:0}body{background:var(--paper);color:var(--ink);font:15px/1.5 var(--font-sans,system-ui,sans-serif);padding:16px}
@@ -18,9 +18,9 @@ button{color:inherit;cursor:pointer;font:inherit;background:var(--paper);border:
 @media(max-width:450px){body{font-size:14px}.choice{gap:7px}.host{padding:10px}.soft{font-size:12px}.part span{aspect-ratio:.92}.bar{height:6px}}
 </style></head>
 <body><main>
-<header><div class="meta">Interactive experiment · 32 edges · 144 tokens</div>
+<header><div class="meta">Research draft · 32 edges · 144 tokens</div>
 <h1>Can a matching get stuck early?</h1>
-<p>Both examples have a way to use every token. Change one clause and two extra ways to stop appear, each leaving 48 tokens behind.</p></header>
+<p>Both examples have a way to use every token. Replacing (−1, −2, −3) with a second copy of (+1, +2, +3) creates two extra ways to stop. Each leaves 48 tokens behind.</p></header>
 <div class="stack"><p class="soft">Select a host to inspect its maximal matchings.</p>
 <div class="choice">
 <button class="host" id="A" aria-pressed="false"><b>A · All eight clauses</b><span class="num green">16 of 16</span><span class="soft">perfect matchings</span><span class="bar"><i></i></span><span class="soft">All use six edges</span></button>
@@ -33,11 +33,12 @@ button{color:inherit;cursor:pointer;font:inherit;background:var(--paper);border:
 <div id="board" role="img" aria-label="Token grid with 24 parts"></div>
 <figcaption class="row"><span>One column per part</span><span class="key"><b style="background:var(--green)"></b>Used</span><span class="key"><b style="background:var(--orange)"></b>Unused</span><span class="key" id="removed"><b style="border:1px dotted var(--soft)"></b>Removed</span></figcaption>
 </figure>
+<p id="choices" class="soft"></p>
 <p id="note"></p>
 </section>
 <section><h2>Why our local test sees the same thing twice</h2>
 <p>Keep just the tokens for one blocking edge and its two alternatives. Both hosts give the same 70 tokens and the same three edges. You can take the blocker alone or take both alternatives. Restoring the other 74 tokens changes which choices can stop.</p>
-<p class="soft">The size bound is 3 × 24 − 2 = 70. The experiment uses the actual supports from the two examples. Each replay checks that every remaining edge meets a chosen one.</p>
+<p class="soft">These are small, unpadded examples. The size bound is 3 × 24 − 2 = 70. The experiment uses the actual supports from the two examples. Each replay checks that every remaining edge meets a chosen one.</p>
 <p class="soft">Research draft · Adapted from <a href="https://arxiv.org/abs/2608.11289">Tao, Yang and Zang</a> to study the question of <a href="https://pagesperso.g-scop.grenoble-inp.fr/~seboa/sebo_files/papers/jalg96cst.pdf#page=19">Caro, Sebő and Tarsi</a>.</p></section>
 </main>
 <script>
@@ -70,6 +71,13 @@ function draw(){
    }
    el('board').append(strip);
  }
+ const describe=([type,x,z])=>{
+   const sign=i=>(i<0?'−':'+')+Math.abs(i);
+   if(type==='L') return 'literal '+sign(x);
+   if(type==='M') return 'marker '+(x+1);
+   return 'filler '+sign(z)+' in row '+(x+1);
+ };
+ el('choices').textContent='Selected edges · '+chosen.map(i=>describe(f.names[i])).join(', ');
  el('note').textContent=local?(idx===0?'The marker blocks both alternatives. All 46 unused tokens together cannot form another legal edge.':'The two alternatives are disjoint. Together they block the marker.'):
    (gap?'These four literal choices satisfy every clause. Every other edge now overlaps a chosen edge.':'These six disjoint edges use every token. Four encode a truth assignment. The other two come from a false clause.');
 }

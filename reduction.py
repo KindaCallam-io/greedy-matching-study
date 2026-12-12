@@ -29,11 +29,12 @@ class Instance:
 
 
 def construct(n, clauses):
+    """Unpadded layout. Use reduce_formula for the full promise reduction."""
     clauses = tuple(tuple(c) for c in clauses)
-    if n < 4 or not clauses:
+    if type(n) is not int or n < 4 or not clauses:
         raise ValueError("Require n >= 4 and at least one clause")
-    if any(len(c) != 3 or len({abs(x) for x in c}) != 3 or
-           any(not 1 <= abs(x) <= n for x in c) for c in clauses):
+    if any(len(c) != 3 or any(type(x) is not int or not 1 <= abs(x) <= n for x in c)
+           or len({abs(x) for x in c}) != 3 for c in clauses):
         raise ValueError("Use exactly three distinct variables in each clause")
     variables = range(1, n+1)
     m, b = len(clauses), n-2
@@ -102,3 +103,23 @@ def construct(n, clauses):
     if not host.perfect(chosen):
         raise AssertionError("Constructed matching is not perfect")
     return Instance(n, clauses, names, host, chosen)
+
+
+def reduce_formula(clauses):
+    """Full reduction for the promises in Theorems 1 and 2, including padding.
+
+    Nonzero signed integer variable names need not be consecutive. Only
+    occurring variables count. Satisfiability is preserved, assignment counts
+    need not be. The unpadded construct() is also used for small illustrations.
+    """
+    rows = tuple(tuple(clause) for clause in clauses)
+    if any(len(c) != 3 or any(type(x) is not int or x == 0 for x in c)
+           or len({abs(x) for x in c}) != 3 for c in rows):
+        raise ValueError("Use three distinct variables as nonzero signed integers")
+    ids = sorted({abs(x) for c in rows for x in c})
+    renumber = {v: i for i, v in enumerate(ids, 1)}
+    n = len(ids)
+    normalized = tuple(tuple(renumber[abs(x)] * (1 if x > 0 else -1) for x in c)
+                       for c in rows)
+    padding = ((n+1, n+2, n+3), (n+4, n+5, n+6))
+    return construct(n+6, normalized + padding)

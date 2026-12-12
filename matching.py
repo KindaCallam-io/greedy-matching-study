@@ -9,7 +9,9 @@ class Host:
     edges: tuple[frozenset[int], ...]
 
     def __post_init__(self):
-        if self.order < 0 or any(not e or min(e) < 0 or max(e) >= self.order for e in self.edges):
+        if (type(self.order) is not int or self.order < 0 or
+                any(not e or any(type(v) is not int or not 0 <= v < self.order for v in e)
+                    for e in self.edges)):
             raise ValueError("Expected nonempty supports in range(order)")
         if len(set(self.edges)) != len(self.edges):
             raise ValueError("Expected a simple hypergraph")
@@ -17,7 +19,7 @@ class Host:
     def used(self, matching):
         out = set()
         for i in matching:
-            if not 0 <= i < len(self.edges) or not out.isdisjoint(self.edges[i]):
+            if type(i) is not int or not 0 <= i < len(self.edges) or not out.isdisjoint(self.edges[i]):
                 raise ValueError("Invalid matching")
             out.update(self.edges[i])
         return frozenset(out)
@@ -45,7 +47,9 @@ class Host:
 
     def check_witness(self, triple):
         i, a, b = triple
-        e, x, y = (self.edges[t] for t in triple)
+        if any(type(t) is not int or not 0 <= t < len(self.edges) for t in (i, a, b)):
+            raise ValueError("Invalid edge index")
+        e, x, y = (self.edges[t] for t in (i, a, b))
         u = x | y | e
         if x & y or not all(d & e for d in self.edges if d <= u):
             raise ValueError("Not a blocking singleton against a disjoint pair")
@@ -72,10 +76,12 @@ class Host:
 
 def exact_cover_side(size, triples):
     """One private token per triple. Retain isolated ground elements."""
+    if type(size) is not int or size < 0:
+        raise ValueError("Invalid ground-set size")
     edges = []
     for i, triple in enumerate(triples):
         t = frozenset(triple)
-        if len(t) != 3 or min(t) < 0 or max(t) >= size:
+        if len(t) != 3 or any(type(x) is not int or not 0 <= x < size for x in t):
             raise ValueError("Expected a 3-subset of range(size)")
         private = frozenset([size + i])
         edges.extend((private, private | t))

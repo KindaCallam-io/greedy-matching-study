@@ -1,42 +1,57 @@
 # Can every maximal matching be perfect?
 
-**Research draft for independent review · 12 December 2026**
+**Research draft · 12 December 2026 · AI-assisted · No external peer review · Priority unverified**
 
-Consider a collection of tasks. Each task consumes a fixed set of tokens and each token can be used once. One schedule uses every token. Can another schedule get stuck while some tokens remain?
+Suppose each task consumes a fixed set of tokens and no token can be reused. One schedule uses every token. Can a different schedule get stuck with tokens left over?
 
-The draft gives a **coNP-completeness proof** for deciding whether every maximal matching is perfect in an explicitly listed hypergraph. Even when each edge takes one token per part and a perfect matching is supplied, recognition remains hard as the number of parts grows.
+[Read the proofs](PROOF.md) · [Adversarial review](REVIEW.md) · [Verification guide](verification/README.md) · [Prior work](LITERATURE.md)
 
-[Read the proof](PROOF.md) · [Check the verification scope](verification/README.md) · [See the source trail](LITERATURE.md) · [Open the interactive comparison offline](index.html)
+## Three proposed results
 
-## Where it comes from
+| Question | Claim | Scope |
+| --- | --- | --- |
+| [1. Is every maximal matching perfect?](PROOF.md#2-main-theorem) | coNP-complete | Explicit uniform partite hypergraphs of variable rank, even with a supplied partition and perfect matching and each edge individually extendible |
+| [2. Does every graph edge belong to a strong clique?](PROOF.md#3-general-partition-graphs) | coNP-hard | General partition graph recognition. The exact complexity remains unresolved here. |
+| [3. Does a perfect matching exist and do all maximal matchings have equal size?](PROOF.md#4-mixed-edge-sizes) | DP-complete | Explicit hypergraphs of unrestricted rank. Distinct edges may be nested. |
 
-The question goes back to [Caro, Sebő and Tarsi (1996), p. 155](https://pagesperso.g-scop.grenoble-inp.fr/~seboa/sebo_files/papers/jalg96cst.pdf#page=19). The proof adapts the conflict graph in [Tao, Yang and Zang (2026)](https://arxiv.org/abs/2608.11289). The key step here is a polynomial-size representation by equal-sized parts. The construction also gives a coNP-hardness result for recognizing general partition graphs. It leaves the exact complexity of that graph problem unresolved.
+The first and third questions coincide when all edges have the same size. They can give opposite answers in either direction on two vertices when sizes differ. DP here means the class of intersections of an NP language with a coNP language.
 
-This work began with a local test for competing matches in token rewriting. The test looks for a restriction of the host on at most $3k-2$ tokens when the largest edge has size $k$. The global question asks about the host exactly as supplied. The pair of examples below demonstrates the difference.
+## Try the experiment
 
-## Try it locally
+Download the [research draft](https://github.com/KindaCallam-io/greedy-matching-study/releases/tag/v0.1.0-draft.1), extract its ZIP and open `index.html`. The [single HTML file](index.html) also works offline on its own. Select A or B and use the arrows to inspect each maximal matching. Switch to the 70-token restriction to see why the local test cannot answer the full-host question.
 
-Python 3.10 or later is sufficient. There are no Python package dependencies.
+| Example | Four-edge stops | Six-edge stops | Every maximal matching perfect? |
+| --- | ---: | ---: | --- |
+| [All eight clauses](examples/unsat.json) | 0 | 16 | Yes |
+| [One clause replaced by a repeated clause](examples/sat.json) | 2 | 16 | No |
+
+Both examples have 144 tokens, 24 parts and 32 edges. Both contain exactly the same three edges on the same 70-token restriction. In the second example two full-host matchings leave 48 tokens unused. These are small unpadded illustrations.
+
+## Reproduce the checks
+
+From the extracted directory, use Python 3.10 or later. The Python checks require only the standard library.
 
 ```sh
 python3 -B demo.py
-python3 -B verify.py
+python3 -B verification/reproduce.py
+python3 -B verification/reproduce.py --full
 ```
 
-To inspect the token lists and all maximal matchings, open the two files under [examples](examples/). To regenerate them use `python3 -B demo.py --export examples`. The interactive comparison runs by opening the downloaded `index.html` in a browser. It needs no server or external scripts.
+The last command adds the independent tests and the complete maximal-clique census of two examples. To include the interactive replay, Lean checks and Nanoda verification, see the [tool requirements and proof boundary](verification/README.md) and run the following command.
 
-| Example | Size-4 maximal matchings | Size-6 maximal matchings | Every maximal matching perfect? |
-| --- | ---: | ---: | --- |
-| [All eight clauses](examples/unsat.json) | 0 | 16 | Yes |
-| [One clause repeated in place of another](examples/sat.json) | 2 | 16 | No |
+```sh
+python3 -B verification/reproduce.py --full --node --lean
+```
 
-Each host has 144 tokens, 24 parts and 32 edges. A perfect matching has size six. Each host also contains the same local obstruction on 70 tokens, with identical token IDs. That obstruction alone cannot decide the full-host question.
+* [reduction.py](reduction.py) implements the incidence construction. Use `reduce_formula(clauses)` for the complete reduction including renumbering and fresh clauses. `construct(n, clauses)` is the lower-level layout and does not enforce the individual-edge promise.
+* [matching.py](matching.py) contains the local test, exact cover component and matching enumerator. Enumerating all maximal matchings may take exponential time.
+* [verify.py](verify.py) and [adversarial.py](adversarial.py) use different enumeration strategies. The proof never relies on enumerating all cliques or all matchings efficiently.
+* [verification](verification/) contains Lean sources, a proof export, replay scripts, logs and the recorded literature searches. [SHA256SUMS](SHA256SUMS) covers the files in the distribution except the manifest itself.
 
-## Files and limitations
+## Background and limits
 
-* `matching.py` implements the induced test, maximal matching enumeration and the exact-cover component. The maximal matching enumerator takes exponential time in the worst case.
-* `reduction.py` constructs the partite hypergraph and a perfect matching from a formula.
-* `verify.py` compares the incidence representation with the source graph, enumerates small instances independently and checks the separate local test.
-* [verification](verification/) contains Lean sources, an independent kernel replay configuration and the test records.
+[Caro, Sebő and Tarsi (1996), p. 155](https://pagesperso.g-scop.grenoble-inp.fr/~seboa/sebo_files/papers/jalg96cst.pdf#page=19) posed an unbounded-rank recognition question. We distinguish two readings of greedy matchability. Our reductions adapt the graph of [Tao, Yang and Zang](https://arxiv.org/abs/2608.11289). The key additional construction represents its vertices by hyperedges in equal-sized parts.
 
-These are proposed results, with AI-assisted research and implementation. There has been no external peer review. Priority is unverified. A useful review would check the equal-part construction, identify earlier equivalent results, and examine the two definitions of greedy matchability. The computational claims here concern explicit hypergraphs. They do not establish a complexity classification for the dynamics of an individual Wolfram model.
+An earlier local test in this project sought obstructions on at most $3k-2$ tokens when edge sizes are bounded by $k$. [Section 5](PROOF.md#5-where-the-local-algorithm-applies) derives it from the 1996 structure argument. The global results here concern explicitly listed hypergraphs. They do not classify the dynamics of a particular Wolfram rule.
+
+We welcome counterexamples, corrections and earlier references. Independent AI checks and kernel-checked lemmas leave the complete complexity arguments open to human review.

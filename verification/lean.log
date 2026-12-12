@@ -8,6 +8,17 @@ replaying Incidence
 'Core.graphDecision' depends on axioms: [propext, Classical.choice, Quot.sound]
 replaying Strong
 replaying Strong
+'Core.fixed_marker_fails' depends on axioms: [propext, Quot.sound]
+'Core.Rows.build' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Shift
+replaying Shift
+'Mixed.onePerIndex' does not depend on any axioms
+'Mixed.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mixed.productSizes' depends on axioms: [propext]
+replaying Mixed
+replaying Mixed
+replaying Audit
+replaying Audit
 Lean default kernel accepts the solution
 axiom propext {a b : Prop} : Iff a b → Eq a b
 
@@ -15,4 +26,4 @@ axiom Quot.sound.{u} {α : Sort u} {r : α → α → Prop} {a b : α} : r a b �
 
 axiom Classical.choice.{u} {α : Sort u} : Nonempty α → α
 
-Checked 626 declarations with no errors
+Checked 763 declarations with no errors

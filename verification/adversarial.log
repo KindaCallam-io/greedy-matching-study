@@ -1,0 +1,6 @@
+Referee suite {'X3C': 5010, 'all edges promise': 322, 'graph tests': 6030, 'instances': 6321, 'malformed inputs rejected': 7, 'matchings': 139569, 'maximal cliques visited': 188196, 'product': 10, 'unsat': 19}
+Fresh padding {'all edges promise': 256, 'full reductions': 256, 'instances': 256, 'matchings': 148025, 'unsat': 1}
+Full clique census UNSAT 80 maximal independent sets 1052437 maximal cliques, all edges covered: True
+Full clique census SAT 87 maximal independent sets 1061077 maximal cliques, all edges covered: False
+Clique census {'all edges promise': 2, 'graph tests': 2, 'instances': 2, 'matchings': 167, 'maximal cliques visited': 2113514, 'unsat': 1}
+Adversarial checks passed.
