@@ -1,0 +1,382 @@
+[
+ {
+  "source": "web",
+  "query": "2026 arxiv \"maximal\" \"perfect\" coNP-complete hypergraph perfect matchings greedily matchable Caro Sebo",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "2026 arXiv graph complexity every maximal clique is maximum greedy graph decomposition coNP perfect matching equimatchable",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "2026 site:arxiv.org \"coNP-complete\" every maximal independent set intersects all cliques strong clique partition well covered perfect graph 2026",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "site:arxiv.org 2026 \"Recognizing Greedy Structures\" Caro Sebő maximum linear forests problems open complexity",
+  "empty": true
+ },
+ {
+  "source": "web",
+  "query": "\"greedily matchable\" \"hypergraph\" coNP-complete packing maximal perfect 2026",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "\"every maximal matching is perfect\" hypergraphs complexity coNP complete",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "\"greedily matchable hypergraphs\" complexity \"open\" matching hypergraph hardness 2026",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "\"greedily matchable\" \"hypergraphs\" Beckenbach recognition problem coNP complete r-uniform",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "\"greedily matchable\" \"CIS\" hypergraphs complexity August 2026 Tao Yang Zang",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "\"every maximal matching is perfect\" hypergraph coNP complete uniform input greedy perfect matching recognition Caro 2026",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "\"strong clique\" \"every maximal matching\" hypergraph perfect matching coNP hard edge extension equimatchable",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "\"greedily matchable\" hypergraph \"coNP\" arxiv \"2026\" uniform extendable \"strong\"",
+  "empty": true
+ },
+ {
+  "source": "web",
+  "query": "\"CIS graphs\" \"coNP-complete\" strong cliques clique partition recognition 2026 arxiv Tao Yang Zang consequences",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "\"How Difficult Is It to Recognize CIS Graphs\" \"strong\" hypergraphs open problem 2026 arxiv recognizability localizable",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "\"strong clique partition\" \"co-NP\" verification all strong cliques graph partition \"open\" localizable",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "site:arxiv.org \"localizable graphs\" 2026 \"coNP-complete\" strong cliques partition CIS recognition computational problem",
+  "empty": true
+ },
+ {
+  "source": "web",
+  "query": "site:arxiv.org \"greedily matchable\" hypergraphs \"maximal\" perfect complexity",
+  "empty": true
+ },
+ {
+  "source": "web",
+  "query": "site:arxiv.org \"strong cliques\" \"CIS\" graphs 2026 Tao arXiv localizable",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "hypergraph \"greedily matchable\" \"coNP-complete\" \"perfect\" recognition Beckenbach hardness 2025 2026 extendibility",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "\"randomly matchable hypergraphs\" recognition computational complexity \"greedy perfect\" graphs",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "\"greedily matchable\" hypergraphs line graph strong clique cover \"problem\" complexity",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "localizable graphs recognition open complexity well covered partition strong cliques weakly chordal Hujdurovic Milanic Ries",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "complexity open problems \"Strong Clique Partition\" verification weakly chordal detecting strong cliques known co-NP",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "\"strong cliques\" \"given partition\" graphs verification \"co-NP-complete\" recognition problems",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "\"greedily matchable\" \"line graph\" Beckenbach strong clique perfect matching hypergraphs Chapter 4 degree",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "\"Greedily matchable\" \"Beckenbach\" hypergraph tight cut \"open problem\" matching covered graphs strong cliques 2026",
+  "empty": true
+ },
+ {
+  "source": "web",
+  "query": "\"recognizing CIS graphs\" co-np complete 2026 application recognition open problem constraints strong graphs Zang cliques",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "\"general partition graphs\" open recognition coNP-complete 2026 CIS graphs strong clique every edge complexity",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "\"general partition graphs\" \"NP-hard\" \"open\" recognition edge strong clique cover complexity Hujdurovic 2026",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "\"Strong Clique Edge Cover\" problem open graph recognition NP complete 2026",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "\"strong clique edge cover\" arxiv 2026 complexity general partition graphs CIS graphs hard recognition \"Tao\"",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "\"general partition graphs\" recognizing open problem computational complexity Pi_2 complete strong cliques",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "\"Matchings and Flows in Hypergraphs\" Beckenbach 2019 DOI FU Berlin",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "\"greedily matchable\" general partition graphs complexity \"co-NP\" hypergraphs strong clique edge cover open problem",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "\"general partition graphs\" \"coNP\" \"CIS graphs\" \"recognition\" 2026 after:2024-01-01",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "\"strong clique edge cover\" 2026 general graphs hardness Hujdurovic after:2021-01-01",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "\"general partition graphs\" NP-hard recognizing 2026 arXiv Milanič \"CIS\" strongly perfect",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "\"recognizing general partition graphs\" hardness complexity graph classes problems list recent 2026",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "site:arxiv.org \"general partition graphs\" recognition hardness Milanic complexity 2026 CIS graphs partitionability",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "\"general partitionability\" NP-hard computational complexity recognition graphs 2026 Hujdurovic \"edge cover\" strong clique",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "\"2608.11289\" \"CIS\" arxiv solved papers general partition graphs new preprint hardness",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "site:arxiv.org \"strong clique edge cover\" recognition complexity 2026 open",
+  "empty": true
+ },
+ {
+  "source": "web",
+  "query": "\"Strong Clique Extension\" complexity \"open problem\" Hujdurovic graph general complexity open existential hardness",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "\"Strong Clique Edge Cover\" \"open\"  problem detection 2018 weakly chordal NP hard edge cover",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "\"strong clique\" \"second level\" polynomial hierarchy general partition graphs recognition Sigma_2",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "\"general partition graph\" \"weakly CIS\" complexity recognition strong clique covering edges open question strongly equistable graphs",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "\"recognition\" of \"equistable graphs\" open problem coNP hard strongly equistable graphs partition graph",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "\"r-partite\" \"greedily matchable\" hypergraphs perfect every matching k-extendable Beckenbach matching covered all matchings extend perfect",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "\"every matching\" \"perfect matching\" r-partite hypergraphs matching covered coNP-complete every maximal matching hypergraph extendable complexity",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "\"perfect\" \"maximal matchings\" r-partite uniform hypergraphs \"coNP-complete\" number minimum maximal hardness approximation",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "\"general partition graph\" \"recognition\" complexity open problem NP-hard graph classes 2026 ICALP interval graph characterization partition edge cliques",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "\"Detecting strong cliques\" Strong Clique Edge Cover 2019 2020 Milanic author Goren",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "\"greedily matchable hypergraph\" complexity open 2026 \"k-extendability\" Beckenbach perfect matchings",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "\"Beckenbach\" \"greedily matchable\" matchings hypergraphs 2026 computational complexity \"perfect matching\" algorithm",
+  "empty": true
+ },
+ {
+  "source": "web",
+  "query": "\"minimum maximal matching\" hypergraphs inapproximability hardness approximation hypergraph k-uniform \"perfect matching\"",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "\"minimum maximal\" \"matching\" \"hypergraphs\" k-dimensional matching minimum maximal approximability hyperedge dominating set hardness maximal matching k-set packing 2 epsilon",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "\"minimum maximal matching\" \"hypergraphs\" approximation \"k-partite\" set packing hardness perfect uniform 2 \"clumsy\" minimum maximal set packing",
+  "empty": true
+ },
+ {
+  "source": "web",
+  "query": "3SAT exactly three distinct variables per clause NP complete E3SAT SAT UNSAT DP complete Papadimitriou Yannakakis exact cover by 3 sets X3C source",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "\"SAT-UNSAT\" \"DP-complete\" Papadimitriou Yannakakis NP complete X3C exact cover by 3 sets complexity",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "\"3-SAT\" \"three distinct variables\" NP-complete 3 literals clause theorem MIT edu",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "\"greedy\" \"perfect matching\" \"Caro\" \"Tarsi\" coNP hypergraph computational complexity open greedy H-decomposition exact cover decision hypergraph perfect algorithm latest results",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "\"every matching\" \"extends to a perfect matching\" hypergraph hypergraphs recognition complexity matching covered greedily matchability NP-hardness",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "\"every maximal matching\" covers all vertices hypergraphs perfect \"greedy\" co-NP complete strong cliques uniform multipartite co-NP algorithm",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "\"recognizing general partition graphs\" NP complexity Milanič \"CIS\" graph edge clique partition Zang 2026",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "\"equimatchable\" uniform hypergraph perfect matching \"coNP-complete\" DP perfect matching size equal every maximal 2026",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "\"general partitionability\" \"recognizing\" 2026 graph theory \"strong clique edge cover\" arxiv authors Milanic 2025 problem updates github",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "\"greedily matchable\" \"Caro\" bounded hyperedge size unbounded decision problem recognition \"coNP\" polynomial time Greedy maximal packing recognition",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "\"10.1016/j.dam.2026.12.011\" \"How difficult is it to recognize CIS graphs?\" 2026 article graphs \"general partition\"",
+  "empty": true
+ },
+ {
+  "source": "web",
+  "query": "\"How difficult is it to recognize CIS graphs?\" Elsevier 2026 \"partition\" Tao Yang Zang strong clique",
+  "empty": false
+ },
+ {
+  "source": "web",
+  "query": "\"How difficult is it to recognize CIS graphs?\" \"general partition\" December 2026 hardness updated \"coNP\"",
+  "empty": false
+ },
+ {
+  "source": "arXiv",
+  "query": "complexity of recognizing greedily matchable hypergraphs every maximal matching is perfect Caro Sebo Tarsi",
+  "empty": false
+ },
+ {
+  "source": "arXiv",
+  "query": "Every matching extends to a perfect matching r-uniform hypergraph partite recognition maximal matchings decision hardness Beckenbach",
+  "empty": false
+ },
+ {
+  "source": "arXiv",
+  "query": "general partition graphs strong clique edge cover recognition coNP hardness Hujdurovic Milanic Ries",
+  "empty": false
+ },
+ {
+  "source": "arXiv",
+  "query": "complexity recognition CIS graphs Tao Yang Zang reduction 3SAT strong clique covering edges",
+  "empty": false
+ },
+ {
+  "source": "arXiv",
+  "query": "Minimum maximal matching uniform hypergraphs k-dimensional NP-hard gap perfect matching",
+  "empty": false
+ },
+ {
+  "source": "arXiv",
+  "query": "greedy perfect matching recognition hypergraphs greedy structures maximal equal sized matching coNP decision open problem 1996",
+  "empty": false
+ }
+]

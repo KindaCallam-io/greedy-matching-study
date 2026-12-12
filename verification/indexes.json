@@ -1,0 +1,1047 @@
+{
+ "OpenAlex": {
+  "Title How difficult is it to recognize CIS graphs": {
+   "url": "https://api.openalex.org/works?select=id%2Ctitle%2Cdoi%2Cpublication_year%2Ccited_by_count&per_page=100&filter=title.search%3AHow+difficult+is+it+to+recognize+CIS+graphs",
+   "total": 1,
+   "hits": [
+    {
+     "id": "https://openalex.org/W7202369804",
+     "title": "How difficult is it to recognize CIS graphs?",
+     "doi": "https://doi.org/10.1016/j.dam.2026.12.011",
+     "publication_year": 2026,
+     "cited_by_count": 1
+    }
+   ]
+  },
+  "Cites W7202369804": {
+   "url": "https://api.openalex.org/works?select=id%2Ctitle%2Cdoi%2Cpublication_year%2Ccited_by_count&per_page=100&filter=cites%3AW7202369804&sort=publication_year%3Adesc",
+   "total": 1,
+   "hits": [
+    {
+     "id": "https://openalex.org/W7225249660",
+     "title": "On Gallai $d$-colored circulants",
+     "doi": "https://doi.org/10.48550/arxiv.2611.03695",
+     "publication_year": 2026,
+     "cited_by_count": 0
+    }
+   ]
+  },
+  "Title Detecting strong cliques": {
+   "url": "https://api.openalex.org/works?select=id%2Ctitle%2Cdoi%2Cpublication_year%2Ccited_by_count&per_page=100&filter=title.search%3ADetecting+strong+cliques",
+   "total": 2,
+   "hits": [
+    {
+     "id": "https://openalex.org/W2888394449",
+     "title": "Detecting strong cliques",
+     "doi": "https://doi.org/10.1016/j.disc.2019.06.010",
+     "publication_year": 2019,
+     "cited_by_count": 6
+    },
+    {
+     "id": "https://openalex.org/W4392252125",
+     "title": "Detecting Strong Cliques in Co-authorship Networks",
+     "doi": "https://doi.org/10.1007/978-3-031-53499-7_16",
+     "publication_year": 2024,
+     "cited_by_count": 0
+    }
+   ]
+  },
+  "Cites W2888394449": {
+   "url": "https://api.openalex.org/works?select=id%2Ctitle%2Cdoi%2Cpublication_year%2Ccited_by_count&per_page=100&filter=cites%3AW2888394449&sort=publication_year%3Adesc",
+   "total": 6,
+   "hits": [
+    {
+     "id": "https://openalex.org/W3162867753",
+     "title": "Ισχυρές κλίκες σε γραφήματα",
+     "doi": "https://doi.org/10.26268/heal.uoi.10496",
+     "publication_year": 2021,
+     "cited_by_count": 0
+    },
+    {
+     "id": "https://openalex.org/W3037633671",
+     "title": "Strong Cliques in Diamond-Free Graphs",
+     "doi": "https://doi.org/10.1016/j.tcs.2020.12.001",
+     "publication_year": 2020,
+     "cited_by_count": 6
+    },
+    {
+     "id": "https://openalex.org/W2905396358",
+     "title": "Mind the independence gap",
+     "doi": "https://doi.org/10.1016/j.disc.2020.111943",
+     "publication_year": 2020,
+     "cited_by_count": 1
+    },
+    {
+     "id": "https://openalex.org/W2889463173",
+     "title": "Strong cliques in vertex‐transitive graphs",
+     "doi": "https://doi.org/10.1002/jgt.22573",
+     "publication_year": 2020,
+     "cited_by_count": 3
+    },
+    {
+     "id": "https://openalex.org/W2905516113",
+     "title": "A Characterization of Claw-free CIS Graphs and New Results on the Order of CIS Graphs",
+     "doi": "https://doi.org/10.1016/j.entcs.2019.08.003",
+     "publication_year": 2019,
+     "cited_by_count": 3
+    },
+    {
+     "id": "https://openalex.org/W7149007365",
+     "title": "Extension of NP Optimization Problems",
+     "doi": "https://doi.org/10.70675/f7dd3434zb39cz4cc8z9795z51c31a47c8cf",
+     "publication_year": 2019,
+     "cited_by_count": 2
+    }
+   ]
+  },
+  "Title Matchings and flows in hypergraphs": {
+   "url": "https://api.openalex.org/works?select=id%2Ctitle%2Cdoi%2Cpublication_year%2Ccited_by_count&per_page=100&filter=title.search%3AMatchings+and+flows+in+hypergraphs",
+   "total": 5,
+   "hits": [
+    {
+     "id": "https://openalex.org/W2998085734",
+     "title": "Matchings and Flows in Hypergraphs",
+     "doi": "https://doi.org/10.17169/refubium-2157",
+     "publication_year": 2019,
+     "cited_by_count": 9
+    },
+    {
+     "id": "https://openalex.org/W4288737354",
+     "title": "On the complexity of stable hypergraph matching, stable multicommodity flow and related problems",
+     "doi": "https://doi.org/10.1016/j.tcs.2022.07.025",
+     "publication_year": 2022,
+     "cited_by_count": 15
+    },
+    {
+     "id": "https://openalex.org/W7196979318",
+     "title": "Generative Flow-Matching Modeling of the Neurodevelopmental Connectome via Dynamic Hypergraphs",
+     "doi": "https://doi.org/10.1145/3770855.3819022",
+     "publication_year": 2026,
+     "cited_by_count": 0
+    },
+    {
+     "id": "https://openalex.org/W7220368160",
+     "title": "Structural-Functional Brain Connectivity Generation via Multimodal Hypergraph-based Flow Matching",
+     "doi": "https://doi.org/10.48550/arxiv.2610.02722",
+     "publication_year": 2026,
+     "cited_by_count": 0
+    },
+    {
+     "id": "https://openalex.org/W7241622364",
+     "title": "Groups Shape Futures, Futures Define Groups: Hypothesis-Conditioned Hypergraph Flow Matching for Collective Motion Forecasting",
+     "doi": "https://doi.org/10.48550/arxiv.2611.36455",
+     "publication_year": 2026,
+     "cited_by_count": 0
+    }
+   ]
+  },
+  "Cites W2998085734": {
+   "url": "https://api.openalex.org/works?select=id%2Ctitle%2Cdoi%2Cpublication_year%2Ccited_by_count&per_page=100&filter=cites%3AW2998085734&sort=publication_year%3Adesc",
+   "total": 9,
+   "hits": [
+    {
+     "id": "https://openalex.org/W4398191694",
+     "title": "Operator systems, contextuality and non-locality",
+     "doi": "https://doi.org/10.4064/dm240830-4-11",
+     "publication_year": 2026,
+     "cited_by_count": 2
+    },
+    {
+     "id": "https://openalex.org/W7204998014",
+     "title": "Polarizations of Artin monomial ideals",
+     "doi": "https://doi.org/10.5802/alco.500",
+     "publication_year": 2026,
+     "cited_by_count": 8
+    },
+    {
+     "id": "https://openalex.org/W7207809697",
+     "title": "Higher-order rich clubs and configuration models on general directed hypergraphs",
+     "doi": "https://doi.org/10.48550/arxiv.2609.01624",
+     "publication_year": 2026,
+     "cited_by_count": 0
+    },
+    {
+     "id": "https://openalex.org/W7160143545",
+     "title": "Fast Globally Optimal and Geometrically Consistent 3D Shape Matching",
+     "doi": "https://doi.org/10.1109/iccv51701.2025.00093",
+     "publication_year": 2025,
+     "cited_by_count": 12
+    },
+    {
+     "id": "https://openalex.org/W4387623732",
+     "title": "Wireless Network Scheduling With Discrete Propagation Delays: Theorems and Algorithms",
+     "doi": "https://doi.org/10.1109/tit.2023.3324180",
+     "publication_year": 2023,
+     "cited_by_count": 3
+    },
+    {
+     "id": "https://openalex.org/W4386996806",
+     "title": "An Introduction to Complex Networks in Climate Finance",
+     "doi": "https://doi.org/10.3390/e25101371",
+     "publication_year": 2023,
+     "cited_by_count": 8
+    },
+    {
+     "id": "https://openalex.org/W4225558362",
+     "title": "Efficient Quantum Network Communication Using Optimized Entanglement Swapping Trees",
+     "doi": "https://doi.org/10.1109/tqe.2022.3168784",
+     "publication_year": 2022,
+     "cited_by_count": 75
+    },
+    {
+     "id": "https://openalex.org/W3127575101",
+     "title": "Deutsche Bahn Schedules Train Rotations Using Hypergraph Optimization",
+     "doi": "https://doi.org/10.1287/inte.2020.1069",
+     "publication_year": 2021,
+     "cited_by_count": 17
+    },
+    {
+     "id": "https://openalex.org/W4235053102",
+     "title": "Train Rotation Optimization",
+     "doi": "https://doi.org/10.1007/978-3-030-81455-7_20",
+     "publication_year": 2021,
+     "cited_by_count": 0
+    }
+   ]
+  },
+  "Title On the recognition of general partition graphs": {
+   "url": "https://api.openalex.org/works?select=id%2Ctitle%2Cdoi%2Cpublication_year%2Ccited_by_count&per_page=100&filter=title.search%3AOn+the+recognition+of+general+partition+graphs",
+   "total": 1,
+   "hits": [
+    {
+     "id": "https://openalex.org/W1497440123",
+     "title": "On the Recognition of General Partition Graphs",
+     "doi": "https://doi.org/10.1007/978-3-540-39890-5_24",
+     "publication_year": 2003,
+     "cited_by_count": 22
+    }
+   ]
+  },
+  "Cites W1497440123": {
+   "url": "https://api.openalex.org/works?select=id%2Ctitle%2Cdoi%2Cpublication_year%2Ccited_by_count&per_page=100&filter=cites%3AW1497440123&sort=publication_year%3Adesc",
+   "total": 20,
+   "hits": [
+    {
+     "id": "https://openalex.org/W3162867753",
+     "title": "Ισχυρές κλίκες σε γραφήματα",
+     "doi": "https://doi.org/10.26268/heal.uoi.10496",
+     "publication_year": 2021,
+     "cited_by_count": 0
+    },
+    {
+     "id": "https://openalex.org/W3037633671",
+     "title": "Strong Cliques in Diamond-Free Graphs",
+     "doi": "https://doi.org/10.1016/j.tcs.2020.12.001",
+     "publication_year": 2020,
+     "cited_by_count": 6
+    },
+    {
+     "id": "https://openalex.org/W3091696729",
+     "title": "Short proofs on the structure of general partition, equistable and triangle graphs",
+     "doi": "https://doi.org/10.1016/j.dam.2020.09.007",
+     "publication_year": 2020,
+     "cited_by_count": 0
+    },
+    {
+     "id": "https://openalex.org/W2888394449",
+     "title": "Detecting strong cliques",
+     "doi": "https://doi.org/10.1016/j.disc.2019.06.010",
+     "publication_year": 2019,
+     "cited_by_count": 6
+    },
+    {
+     "id": "https://openalex.org/W2147800344",
+     "title": "On Graphs Whose Maximal Cliques and Stable Sets Intersect",
+     "doi": "https://doi.org/10.1007/978-3-319-94830-0_2",
+     "publication_year": 2018,
+     "cited_by_count": 10
+    },
+    {
+     "id": "https://openalex.org/W2527172197",
+     "title": "Graphs vertex-partitionable into strong cliques",
+     "doi": "https://doi.org/10.1016/j.disc.2018.02.013",
+     "publication_year": 2018,
+     "cited_by_count": 11
+    },
+    {
+     "id": "https://openalex.org/W2590465312",
+     "title": "1-Triangle graphs and perfect neighborhood sets",
+     "doi": "https://doi.org/10.1134/s1990478917010070",
+     "publication_year": 2017,
+     "cited_by_count": 0
+    },
+    {
+     "id": "https://openalex.org/W2952722345",
+     "title": "ХАРАКТЕРИЗАЦИЯ 1-ТРЕУГОЛЬНЫХ ГРАФОВ",
+     "doi": null,
+     "publication_year": 2016,
+     "cited_by_count": 0
+    },
+    {
+     "id": "https://openalex.org/W1656105621",
+     "title": "Recognizing k-equistable Graphs in FPT Time",
+     "doi": "https://doi.org/10.1007/978-3-662-53174-7_34",
+     "publication_year": 2016,
+     "cited_by_count": 4
+    },
+    {
+     "id": "https://openalex.org/W1778521510",
+     "title": "Equistarable Graphs and Counterexamples to Three Conjectures on Equistable Graphs",
+     "doi": "https://doi.org/10.1002/jgt.22040",
+     "publication_year": 2016,
+     "cited_by_count": 12
+    },
+    {
+     "id": "https://openalex.org/W2179516677",
+     "title": "Structural Results for General Partition, Equistable and Triangle graphs",
+     "doi": "https://doi.org/10.1016/j.endm.2015.06.096",
+     "publication_year": 2015,
+     "cited_by_count": 2
+    },
+    {
+     "id": "https://openalex.org/W1798473150",
+     "title": "Strong cliques and equistability of EPT graphs",
+     "doi": "https://doi.org/10.1016/j.dam.2015.09.016",
+     "publication_year": 2015,
+     "cited_by_count": 6
+    },
+    {
+     "id": "https://openalex.org/W2119925787",
+     "title": "On equistable, split, CIS, and related classes of graphs",
+     "doi": "https://doi.org/10.1016/j.dam.2015.07.023",
+     "publication_year": 2015,
+     "cited_by_count": 15
+    },
+    {
+     "id": "https://openalex.org/W2065354512",
+     "title": "Equistable simplicial, very well-covered, and line graphs",
+     "doi": "https://doi.org/10.1016/j.dam.2013.01.022",
+     "publication_year": 2013,
+     "cited_by_count": 13
+    },
+    {
+     "id": "https://openalex.org/W2183714943",
+     "title": "On the Recognition of k-Equistable Graphs",
+     "doi": "https://doi.org/10.1007/978-3-642-34611-8_29",
+     "publication_year": 2012,
+     "cited_by_count": 11
+    },
+    {
+     "id": "https://openalex.org/W2091196599",
+     "title": "On the complexity of the independent set problem in triangle graphs",
+     "doi": "https://doi.org/10.1016/j.disc.2011.04.001",
+     "publication_year": 2011,
+     "cited_by_count": 12
+    },
+    {
+     "id": "https://openalex.org/W2075637037",
+     "title": "Equistable graphs, general partition graphs, triangle graphs, and graph products",
+     "doi": "https://doi.org/10.1016/j.dam.2011.03.011",
+     "publication_year": 2011,
+     "cited_by_count": 23
+    },
+    {
+     "id": "https://openalex.org/W2047899858",
+     "title": "Independent Domination in Triangle Graphs",
+     "doi": "https://doi.org/10.1016/j.endm.2007.01.048",
+     "publication_year": 2007,
+     "cited_by_count": 15
+    },
+    {
+     "id": "https://openalex.org/W2047082930",
+     "title": "Bipartite bihypergraphs: A survey and new results",
+     "doi": "https://doi.org/10.1016/j.disc.2005.10.026",
+     "publication_year": 2006,
+     "cited_by_count": 14
+    },
+    {
+     "id": "https://openalex.org/W2047444378",
+     "title": "Improved bottleneck domination algorithms",
+     "doi": "https://doi.org/10.1016/j.dam.2006.02.003",
+     "publication_year": 2006,
+     "cited_by_count": 3
+    }
+   ]
+  },
+  "Title Recognizing Greedy Structures": {
+   "url": "https://api.openalex.org/works?select=id%2Ctitle%2Cdoi%2Cpublication_year%2Ccited_by_count&per_page=100&filter=title.search%3ARecognizing+Greedy+Structures",
+   "total": 1,
+   "hits": [
+    {
+     "id": "https://openalex.org/W2044585960",
+     "title": "Recognizing Greedy Structures",
+     "doi": "https://doi.org/10.1006/jagm.1996.0006",
+     "publication_year": 1996,
+     "cited_by_count": 63
+    }
+   ]
+  },
+  "Cites W2044585960": {
+   "url": "https://api.openalex.org/works?select=id%2Ctitle%2Cdoi%2Cpublication_year%2Ccited_by_count&per_page=100&filter=cites%3AW2044585960&sort=publication_year%3Adesc",
+   "total": 62,
+   "hits": [
+    {
+     "id": "https://openalex.org/W7225660547",
+     "title": "Results on Grundy Edge Coloring of Some Special Graphs",
+     "doi": "https://doi.org/10.11648/j.ajam.20261406.11",
+     "publication_year": 2026,
+     "cited_by_count": 0
+    },
+    {
+     "id": "https://openalex.org/W7201935008",
+     "title": "On well ve-covered and well ev‑covered graphs",
+     "doi": null,
+     "publication_year": 2026,
+     "cited_by_count": 1
+    },
+    {
+     "id": "https://openalex.org/W7116915664",
+     "title": "Results on Grundy Chromatic Number of Prism graphs",
+     "doi": "https://doi.org/10.19139/soic-2310-5070-3093",
+     "publication_year": 2025,
+     "cited_by_count": 2
+    },
+    {
+     "id": "https://openalex.org/W4408590858",
+     "title": "Generating subgraphs in chordal graphs",
+     "doi": "https://doi.org/10.1016/j.dam.2025.02.042",
+     "publication_year": 2025,
+     "cited_by_count": 2
+    },
+    {
+     "id": "https://openalex.org/W7216328002",
+     "title": "Results on Grundy Number of Fan Graph Families",
+     "doi": null,
+     "publication_year": 2024,
+     "cited_by_count": 2
+    },
+    {
+     "id": "https://openalex.org/W7115251125",
+     "title": "Structure and algorithms for graph classes",
+     "doi": null,
+     "publication_year": 2024,
+     "cited_by_count": 0
+    },
+    {
+     "id": "https://openalex.org/W4402483366",
+     "title": "Ultimate Greedy Approximation of Independent Sets in Subcubic Graphs",
+     "doi": "https://doi.org/10.1007/s00453-024-01268-7",
+     "publication_year": 2024,
+     "cited_by_count": 5
+    },
+    {
+     "id": "https://openalex.org/W4396917320",
+     "title": "Distinct sizes of maximal independent sets on graphs with restricted girth",
+     "doi": "https://doi.org/10.1051/ro/2024110",
+     "publication_year": 2024,
+     "cited_by_count": 1
+    },
+    {
+     "id": "https://openalex.org/W4393177909",
+     "title": "Recognizing Relating Edges in Graphs Without Cycles of Length 6",
+     "doi": "https://doi.org/10.2139/ssrn.4777784",
+     "publication_year": 2024,
+     "cited_by_count": 0
+    },
+    {
+     "id": "https://openalex.org/W4391127473",
+     "title": "Results on Grundy Chromatic Number of Join Graph of Graphs",
+     "doi": "https://doi.org/10.61091/ars157-06",
+     "publication_year": 2023,
+     "cited_by_count": 0
+    },
+    {
+     "id": "https://openalex.org/W4388895640",
+     "title": "Computing well-covered vector spaces of graphs using modular decomposition",
+     "doi": "https://doi.org/10.1007/s40314-023-02502-8",
+     "publication_year": 2023,
+     "cited_by_count": 5
+    },
+    {
+     "id": "https://openalex.org/W4386526476",
+     "title": "Grundy number of corona product of some graphs",
+     "doi": "https://doi.org/10.22199/issn.0717-6279-4962",
+     "publication_year": 2023,
+     "cited_by_count": 0
+    },
+    {
+     "id": "https://openalex.org/W4386224059",
+     "title": "Well-Covered Graphs With Constraints On $$\\Delta $$ And $$\\delta $$",
+     "doi": "https://doi.org/10.1007/s00224-023-10140-0",
+     "publication_year": 2023,
+     "cited_by_count": 1
+    },
+    {
+     "id": "https://openalex.org/W4385381900",
+     "title": "RESULTS ON GRUNDY CHROMATIC NUMBER OF JOIN GRAPH OF GRAPHS",
+     "doi": "https://doi.org/10.17654/0974165823058",
+     "publication_year": 2023,
+     "cited_by_count": 0
+    },
+    {
+     "id": "https://openalex.org/W4379141267",
+     "title": "Recognizing well-dominated graphs is coNP-complete",
+     "doi": "https://doi.org/10.1016/j.ipl.2023.106419",
+     "publication_year": 2023,
+     "cited_by_count": 1
+    },
+    {
+     "id": "https://openalex.org/W2921371825",
+     "title": "Well-indumatched Trees and Graphs of Bounded Girth",
+     "doi": "https://doi.org/10.48550/arxiv.1903.03197",
+     "publication_year": 2023,
+     "cited_by_count": 3
+    },
+    {
+     "id": "https://openalex.org/W2900208070",
+     "title": "Generating Subgraphs in Chordal Graphs",
+     "doi": "https://doi.org/10.2139/ssrn.4478138",
+     "publication_year": 2023,
+     "cited_by_count": 0
+    },
+    {
+     "id": "https://openalex.org/W3193319368",
+     "title": "Weighted well-covered graphs without cycles of lengths 5, 6 and 7",
+     "doi": "https://doi.org/10.1016/j.ipl.2021.106189",
+     "publication_year": 2021,
+     "cited_by_count": 2
+    },
+    {
+     "id": "https://openalex.org/W2900253743",
+     "title": "Recognizing Generating Subgraphs Revisited",
+     "doi": "https://doi.org/10.1142/s0129054121500052",
+     "publication_year": 2021,
+     "cited_by_count": 3
+    },
+    {
+     "id": "https://openalex.org/W4394975028",
+     "title": "Greedy approaches to approximation of some NP-hard combinatorial optimization problems",
+     "doi": "https://doi.org/10.70675/53d34da3z4f41z493azbd9fz93ff112a4cf4",
+     "publication_year": 2020,
+     "cited_by_count": 2
+    },
+    {
+     "id": "https://openalex.org/W2905396358",
+     "title": "Mind the independence gap",
+     "doi": "https://doi.org/10.1016/j.disc.2020.111943",
+     "publication_year": 2020,
+     "cited_by_count": 1
+    },
+    {
+     "id": "https://openalex.org/W2889451042",
+     "title": "Recognizing generating subgraphs in graphs without cycles of lengths 6 and 7",
+     "doi": "https://doi.org/10.1016/j.dam.2020.01.012",
+     "publication_year": 2020,
+     "cited_by_count": 5
+    },
+    {
+     "id": "https://openalex.org/W4390627280",
+     "title": "Independence gap in graphs of girth at least 6",
+     "doi": "https://doi.org/10.59254/sbpo-2020-122670",
+     "publication_year": 2020,
+     "cited_by_count": 1
+    },
+    {
+     "id": "https://openalex.org/W2896615497",
+     "title": "FPT algorithms to recognize well covered graphs",
+     "doi": "https://doi.org/10.23638/dmtcs-21-1-3",
+     "publication_year": 2019,
+     "cited_by_count": 9
+    },
+    {
+     "id": "https://openalex.org/W2804464688",
+     "title": "On Almost Well-Covered Graphs of Girth at Least 6",
+     "doi": "https://doi.org/10.23638/dmtcs-20-2-17",
+     "publication_year": 2018,
+     "cited_by_count": 5
+    },
+    {
+     "id": "https://openalex.org/W2945080359",
+     "title": "Algoritmos FPT para reconhecer grafos bem cobertos",
+     "doi": "https://doi.org/10.5753/etc.2018.3140",
+     "publication_year": 2018,
+     "cited_by_count": 0
+    },
+    {
+     "id": "https://openalex.org/W2279227140",
+     "title": "On Minimum Maximal Distance-k Matchings",
+     "doi": "https://doi.org/10.23638/dmtcs-20-1-3",
+     "publication_year": 2018,
+     "cited_by_count": 6
+    },
+    {
+     "id": "https://openalex.org/W2553527798",
+     "title": "Complexity Results for Generating Subgraphs",
+     "doi": "https://doi.org/10.1007/s00453-017-0325-1",
+     "publication_year": 2017,
+     "cited_by_count": 10
+    },
+    {
+     "id": "https://openalex.org/W167884697",
+     "title": "Well-dominated graphs without cycles of lengths 4 and 5",
+     "doi": "https://doi.org/10.1016/j.disc.2017.02.021",
+     "publication_year": 2017,
+     "cited_by_count": 10
+    },
+    {
+     "id": "https://openalex.org/W2915515624",
+     "title": "On Minimum Maximal Distance-k Matchings",
+     "doi": "https://doi.org/10.1016/j.endm.2016.11.011",
+     "publication_year": 2016,
+     "cited_by_count": 3
+    },
+    {
+     "id": "https://openalex.org/W2521882261",
+     "title": "Graphs with maximal induced matchings of the same size",
+     "doi": "https://doi.org/10.1016/j.dam.2016.08.015",
+     "publication_year": 2016,
+     "cited_by_count": 9
+    },
+    {
+     "id": "https://openalex.org/W2483716866",
+     "title": "Well-covered triangulations: Part IV",
+     "doi": "https://doi.org/10.1016/j.dam.2016.06.030",
+     "publication_year": 2016,
+     "cited_by_count": 4
+    },
+    {
+     "id": "https://openalex.org/W2074504017",
+     "title": "Well-covered graphs without cycles of lengths 4, 5 and 6",
+     "doi": "https://doi.org/10.1016/j.dam.2015.01.001",
+     "publication_year": 2015,
+     "cited_by_count": 15
+    },
+    {
+     "id": "https://openalex.org/W1982617298",
+     "title": "Weighted well-covered claw-free graphs",
+     "doi": "https://doi.org/10.1016/j.disc.2014.10.008",
+     "publication_year": 2014,
+     "cited_by_count": 13
+    },
+    {
+     "id": "https://openalex.org/W2785459235",
+     "title": "Sobre grafos com r tamanhos diferentes de conjuntos independentes maximais e algumas extensões",
+     "doi": null,
+     "publication_year": 2014,
+     "cited_by_count": 0
+    },
+    {
+     "id": "https://openalex.org/W2147078876",
+     "title": "On relating edges in graphs without cycles of length 4",
+     "doi": "https://doi.org/10.1016/j.jda.2013.09.007",
+     "publication_year": 2013,
+     "cited_by_count": 12
+    },
+    {
+     "id": "https://openalex.org/W2009136291",
+     "title": "Extending Berge’s and Favaron’s results about well-covered graphs",
+     "doi": "https://doi.org/10.1016/j.disc.2013.08.016",
+     "publication_year": 2013,
+     "cited_by_count": 5
+    },
+    {
+     "id": "https://openalex.org/W1996812986",
+     "title": "Graphs with Maximal Induced Matchings of the Same Size",
+     "doi": "https://doi.org/10.3182/20120523-3-ro-2023.00065",
+     "publication_year": 2012,
+     "cited_by_count": 3
+    },
+    {
+     "id": "https://openalex.org/W2127109440",
+     "title": "A characterization of certain families of well-covered circulant graphs",
+     "doi": null,
+     "publication_year": 2012,
+     "cited_by_count": 3
+    },
+    {
+     "id": "https://openalex.org/W2592243164",
+     "title": "Workforce scheduling and planning:a combinatorial approach",
+     "doi": "https://doi.org/10.6100/ir731238",
+     "publication_year": 2012,
+     "cited_by_count": 0
+    },
+    {
+     "id": "https://openalex.org/W2029869761",
+     "title": "Recognizing Well Covered Graphs of Families with Special P 4-Components",
+     "doi": "https://doi.org/10.1007/s00373-011-1123-1",
+     "publication_year": 2011,
+     "cited_by_count": 15
+    },
+    {
+     "id": "https://openalex.org/W1606558748",
+     "title": "Weighted well-covered graphs without C4 , C5 , C6 , C7",
+     "doi": "https://doi.org/10.1016/j.dam.2010.11.009",
+     "publication_year": 2010,
+     "cited_by_count": 11
+    },
+    {
+     "id": "https://openalex.org/W1842476630",
+     "title": "On Related Edges in Well-Covered Graphs without Cycles of Length 4 and 6",
+     "doi": "https://doi.org/10.1007/978-3-642-02029-2_14",
+     "publication_year": 2009,
+     "cited_by_count": 7
+    },
+    {
+     "id": "https://openalex.org/W1977854755",
+     "title": "Greedily constructing maximal partial f -factors",
+     "doi": "https://doi.org/10.1016/j.disc.2008.04.047",
+     "publication_year": 2008,
+     "cited_by_count": 1
+    },
+    {
+     "id": "https://openalex.org/W1978020077",
+     "title": "Greedily constructing Hamiltonian paths, Hamiltonian cycles and maximum linear forests",
+     "doi": "https://doi.org/10.1016/j.disc.2006.09.031",
+     "publication_year": 2007,
+     "cited_by_count": 5
+    },
+    {
+     "id": "https://openalex.org/W2188983390",
+     "title": "INDEPENDENCE POLYNOMIALS OF CIRCULANT GRAPHS",
+     "doi": null,
+     "publication_year": 2007,
+     "cited_by_count": 19
+    },
+    {
+     "id": "https://openalex.org/W2139927980",
+     "title": "A Characterization of the 1-well-covered Graphs with no 4-cycles",
+     "doi": "https://doi.org/10.1007/978-3-7643-7400-6_17",
+     "publication_year": 2006,
+     "cited_by_count": 9
+    },
+    {
+     "id": "https://openalex.org/W2038670407",
+     "title": "Results on the Grundy chromatic number of graphs",
+     "doi": "https://doi.org/10.1016/j.disc.2005.06.044",
+     "publication_year": 2006,
+     "cited_by_count": 92
+    },
+    {
+     "id": "https://openalex.org/W1987622756",
+     "title": "Coloring the Maximal Cliques of Graphs",
+     "doi": "https://doi.org/10.1137/s0895480199359995",
+     "publication_year": 2004,
+     "cited_by_count": 87
+    },
+    {
+     "id": "https://openalex.org/W4241342922",
+     "title": "Robust algorithms for restricted domains",
+     "doi": "https://doi.org/10.1016/s0196-6774(03)00048-8",
+     "publication_year": 2003,
+     "cited_by_count": 75
+    },
+    {
+     "id": "https://openalex.org/W2753551793",
+     "title": "A characterisation of cubic parity graphs.",
+     "doi": null,
+     "publication_year": 2003,
+     "cited_by_count": 2
+    },
+    {
+     "id": "https://openalex.org/W2037821860",
+     "title": "Characterization of Zm-well-covered graphs for some classes of graphs",
+     "doi": "https://doi.org/10.1016/s0012-365x(00)00247-8",
+     "publication_year": 2001,
+     "cited_by_count": 2
+    },
+    {
+     "id": "https://openalex.org/W1965786138",
+     "title": "A characterization of Zm-well-covered graphs of girth 6 or more",
+     "doi": "https://doi.org/10.1002/(sici)1097-0118(200004)33:4<246::aid-jgt6>3.0.co;2-6",
+     "publication_year": 2000,
+     "cited_by_count": 6
+    },
+    {
+     "id": "https://openalex.org/W2039321114",
+     "title": "ModelingK-coteries by well-covered graphs",
+     "doi": "https://doi.org/10.1002/(sici)1097-0037(199910)34:3<221::aid-net7>3.0.co;2-m",
+     "publication_year": 1999,
+     "cited_by_count": 14
+    },
+    {
+     "id": "https://openalex.org/W1999553816",
+     "title": "The uniformity space of hypergraphs and its applications",
+     "doi": "https://doi.org/10.1016/s0012-365x(98)00344-6",
+     "publication_year": 1999,
+     "cited_by_count": 19
+    },
+    {
+     "id": "https://openalex.org/W8866102",
+     "title": "Graphs Having the Local Decomposition Property.",
+     "doi": null,
+     "publication_year": 1999,
+     "cited_by_count": 1
+    },
+    {
+     "id": "https://openalex.org/W1996466460",
+     "title": "Local Structure When All Maximal Independent Sets Have Equal Weight",
+     "doi": "https://doi.org/10.1137/s0895480196300479",
+     "publication_year": 1998,
+     "cited_by_count": 47
+    },
+    {
+     "id": "https://openalex.org/W1993265932",
+     "title": "Greedy sets and related problems",
+     "doi": "https://doi.org/10.1016/s0377-2217(96)00270-6",
+     "publication_year": 1997,
+     "cited_by_count": 2
+    },
+    {
+     "id": "https://openalex.org/W2084977359",
+     "title": "The Structure of Well-Covered Graphs and the Complexity of Their Recognition Problems",
+     "doi": "https://doi.org/10.1006/jctb.1996.1742",
+     "publication_year": 1997,
+     "cited_by_count": 47
+    },
+    {
+     "id": "https://openalex.org/W2082456657",
+     "title": "It is hard to know when greedy is good for finding independent sets",
+     "doi": "https://doi.org/10.1016/s0020-0190(96)00208-6",
+     "publication_year": 1997,
+     "cited_by_count": 23
+    },
+    {
+     "id": "https://openalex.org/W2094475111",
+     "title": "Graphs Where Every Maximal Path Is Maximum",
+     "doi": "https://doi.org/10.1006/jctb.1996.0048",
+     "publication_year": 1996,
+     "cited_by_count": 6
+    },
+    {
+     "id": "https://openalex.org/W2029046796",
+     "title": "Well-Covered Claw-Free Graphs",
+     "doi": "https://doi.org/10.1006/jctb.1996.0022",
+     "publication_year": 1996,
+     "cited_by_count": 57
+    }
+   ]
+  },
+  "Title Graphs vertex-partitionable into strong cliques": {
+   "url": "https://api.openalex.org/works?select=id%2Ctitle%2Cdoi%2Cpublication_year%2Ccited_by_count&per_page=100&filter=title.search%3AGraphs+vertex-partitionable+into+strong+cliques",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Search \"greedily matchable hypergraphs\"": {
+   "url": "https://api.openalex.org/works?select=id%2Ctitle%2Cdoi%2Cpublication_year%2Ccited_by_count&per_page=100&search=%22greedily+matchable+hypergraphs%22",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Search \"greedily matchable\" \"hypergraph\"": {
+   "url": "https://api.openalex.org/works?select=id%2Ctitle%2Cdoi%2Cpublication_year%2Ccited_by_count&per_page=100&search=%22greedily+matchable%22+%22hypergraph%22",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Search \"every maximal matching is perfect\" hypergraph": {
+   "url": "https://api.openalex.org/works?select=id%2Ctitle%2Cdoi%2Cpublication_year%2Ccited_by_count&per_page=100&search=%22every+maximal+matching+is+perfect%22+hypergraph",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Search \"strong clique edge cover\"": {
+   "url": "https://api.openalex.org/works?select=id%2Ctitle%2Cdoi%2Cpublication_year%2Ccited_by_count&per_page=100&search=%22strong+clique+edge+cover%22",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Search \"general partition graphs\" \"coNP\"": {
+   "url": "https://api.openalex.org/works?select=id%2Ctitle%2Cdoi%2Cpublication_year%2Ccited_by_count&per_page=100&search=%22general+partition+graphs%22+%22coNP%22",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Search \"general partition graphs\" \"recognition\"": {
+   "url": "https://api.openalex.org/works?select=id%2Ctitle%2Cdoi%2Cpublication_year%2Ccited_by_count&per_page=100&search=%22general+partition+graphs%22+%22recognition%22",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Search \"greedy perfect matching\" hypergraphs \"Caro\"": {
+   "url": "https://api.openalex.org/works?select=id%2Ctitle%2Cdoi%2Cpublication_year%2Ccited_by_count&per_page=100&search=%22greedy+perfect+matching%22+hypergraphs+%22Caro%22",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Search \"Tao\" \"recognize CIS graphs\" coNP": {
+   "url": "https://api.openalex.org/works?select=id%2Ctitle%2Cdoi%2Cpublication_year%2Ccited_by_count&per_page=100&search=%22Tao%22+%22recognize+CIS+graphs%22+coNP",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Search \"greedily matchable\" \"recognition problem\"": {
+   "url": "https://api.openalex.org/works?select=id%2Ctitle%2Cdoi%2Cpublication_year%2Ccited_by_count&per_page=100&search=%22greedily+matchable%22+%22recognition+problem%22",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Search \"uniform hypergraphs\" \"every matching\" \"extend\" \"perfect matching\" maximal greedily": {
+   "url": "https://api.openalex.org/works?select=id%2Ctitle%2Cdoi%2Cpublication_year%2Ccited_by_count&per_page=100&search=%22uniform+hypergraphs%22+%22every+matching%22+%22extend%22+%22perfect+matching%22+maximal+greedily",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Search \"general partitionability\" \"strong clique\" graphs": {
+   "url": "https://api.openalex.org/works?select=id%2Ctitle%2Cdoi%2Cpublication_year%2Ccited_by_count&per_page=100&search=%22general+partitionability%22+%22strong+clique%22+graphs",
+   "error": "HTTP Error 429: Too Many Requests"
+  },
+  "Search \"minimum maximal matching\" hypergraphs \"inapproximability\" partite": {
+   "url": "https://api.openalex.org/works?select=id%2Ctitle%2Cdoi%2Cpublication_year%2Ccited_by_count&per_page=100&search=%22minimum+maximal+matching%22+hypergraphs+%22inapproximability%22+partite",
+   "error": "HTTP Error 429: Too Many Requests"
+  }
+ },
+ "Other": {
+  "zbMATH \"strong clique edge cover\"": {
+   "link": "https://api.zbmath.org/v1/document/_search?search_string=%22strong+clique+edge+cover%22&results_per_page=60",
+   "rows": []
+  },
+  "zbMATH \"greedily matchable\"": {
+   "link": "https://api.zbmath.org/v1/document/_search?search_string=%22greedily+matchable%22&results_per_page=60",
+   "rows": []
+  },
+  "zbMATH \"general partition graphs\"": {
+   "link": "https://api.zbmath.org/v1/document/_search?search_string=%22general+partition+graphs%22&results_per_page=60",
+   "rows": [
+    [
+     "On the recognition of general partition graphs.",
+     "2003",
+     "https://zbmath.org/5655941"
+    ],
+    [
+     "Equistable graphs, general partition graphs, triangle graphs, and graph products",
+     "2011",
+     "https://zbmath.org/5937792"
+    ],
+    [
+     "Equistable simplicial, very well-covered, and line graphs",
+     "2014",
+     "https://zbmath.org/6292076"
+    ],
+    [
+     "Equistarable graphs and counterexamples to three conjectures on equistable graphs",
+     "2017",
+     "https://zbmath.org/6707239"
+    ],
+    [
+     "Strong cliques and equistability of EPT graphs",
+     "2016",
+     "https://zbmath.org/6558403"
+    ],
+    [
+     "Strong cliques and stable sets",
+     "2021",
+     "https://zbmath.org/7636084"
+    ],
+    [
+     "Detecting strong cliques",
+     "2019",
+     "https://zbmath.org/7081674"
+    ],
+    [
+     "Graph-theoretic concepts in computer science. 29th international workshop, WG 2003, Elspeet, The Netherlands, June 19--21, 2003. Revised papers",
+     "2003",
+     "https://zbmath.org/2027288"
+    ],
+    [
+     "Short proofs on the structure of general partition, equistable and triangle graphs",
+     "2021",
+     "https://zbmath.org/7395723"
+    ]
+   ]
+  },
+  "zbMATH \"greedily matchable hypergraphs\"": {
+   "link": "https://api.zbmath.org/v1/document/_search?search_string=%22greedily+matchable+hypergraphs%22&results_per_page=60",
+   "rows": []
+  },
+  "zbMATH \"greedy perfect matching\"": {
+   "link": "https://api.zbmath.org/v1/document/_search?search_string=%22greedy+perfect+matching%22&results_per_page=60",
+   "rows": [
+    [
+     "A note on Euclidean matchings, triangulations and spanning trees",
+     "1983",
+     "https://zbmath.org/4025481"
+    ],
+    [
+     "The Dating Heuristic: A Provably Strong Matching Algorithm for Dating Platforms",
+     "2026",
+     "https://zbmath.org/902304597"
+    ]
+   ]
+  },
+  "zbMATH \"clique\" & \"general partitionability\"": {
+   "link": "https://api.zbmath.org/v1/document/_search?search_string=%22clique%22+%26+%22general+partitionability%22&results_per_page=60",
+   "rows": []
+  },
+  "zbMATH \"every maximal matching\" & \"perfect\"": {
+   "link": "https://api.zbmath.org/v1/document/_search?search_string=%22every+maximal+matching%22+%26+%22perfect%22&results_per_page=60",
+   "rows": [
+    [
+     "Equimatchable factor-critical graphs",
+     "1986",
+     "https://zbmath.org/3993614"
+    ]
+   ]
+  },
+  "zbMATH \"matching extendability\" & hypergraphs": {
+   "link": "https://api.zbmath.org/v1/document/_search?search_string=%22matching+extendability%22+%26+hypergraphs&results_per_page=60",
+   "rows": [
+    [
+     "Extended abstracts of the ninth European conference on combinatorics, graph theory and applications, EuroComb 2017, Vienna, Austria, August 28 -- September 1, 2017",
+     "2017",
+     "https://zbmath.org/6813771"
+    ]
+   ]
+  },
+  "zbMATH \"CIS graphs\" & recognition": {
+   "link": "https://api.zbmath.org/v1/document/_search?search_string=%22CIS+graphs%22+%26+recognition&results_per_page=60",
+   "rows": [
+    [
+     "On split and almost CIS-graphs",
+     "2009",
+     "https://zbmath.org/5529059"
+    ],
+    [
+     "On graphs whose maximal cliques and stable sets intersect",
+     "2018",
+     "https://zbmath.org/7085442"
+    ],
+    [
+     "A characterization of claw-free CIS graphs and new results on the order of CIS graphs",
+     "2019",
+     "https://zbmath.org/7515165"
+    ]
+   ]
+  },
+  "zbMATH \"strong cliques\" & complexity": {
+   "link": "https://api.zbmath.org/v1/document/_search?search_string=%22strong+cliques%22+%26+complexity&results_per_page=60",
+   "rows": [
+    [
+     "Detecting strong cliques",
+     "2019",
+     "https://zbmath.org/7081674"
+    ],
+    [
+     "Strong cliques in diamond-free graphs",
+     "2021",
+     "https://zbmath.org/7305079"
+    ],
+    [
+     "Strong cliques in diamond-free graphs",
+     "2020",
+     "https://zbmath.org/7636211"
+    ],
+    [
+     "Graph-theoretic concepts in computer science. 46th international workshop, WG 2020, Leeds, UK, June 24--26, 2020. Revised selected papers",
+     "2020",
+     "https://zbmath.org/7282877"
+    ]
+   ]
+  },
+  "Semantic Scholar arXiv:2608.11289": {
+   "link": "https://api.semanticscholar.org/graph/v1/paper/arXiv:2608.11289/citations?fields=title,externalIds,year&limit=100",
+   "rows": [
+    [
+     "On Gallai $d$-colored circulants",
+     2026,
+     null
+    ],
+    [
+     "The $\\Delta$-Conjecture for CIS $d$-Graphs",
+     2026,
+     null
+    ]
+   ]
+  },
+  "Semantic Scholar DOI:10.1016/j.disc.2019.06.010": {
+   "link": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.disc.2019.06.010/citations?fields=title,externalIds,year&limit=100",
+   "error": "{'error': 'Paper with id DOI:10.1016/j.disc.2019.06.010 not found'}"
+  },
+  "Semantic Scholar DOI:10.1016/j.dam.2026.12.011": {
+   "link": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.dam.2026.12.011/citations?fields=title,externalIds,year&limit=100",
+   "error": "{'error': 'Paper with id DOI:10.1016/j.dam.2026.12.011 not found'}"
+  },
+  "Semantic Scholar DOI:10.17169/refubium-2157": {
+   "link": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.17169/refubium-2157/citations?fields=title,externalIds,year&limit=100",
+   "error": "{'error': 'Paper with id DOI:10.17169/refubium-2157 not found'}"
+  }
+ }
+}

@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>When a maximal matching stops early</title>
+<style>
+:root{color-scheme:light dark;--ink:var(--color-text-primary,light-dark(#152430,#f0f1f3));--soft:var(--color-text-secondary,light-dark(#4d5d64,#c0c8ce));--paper:var(--color-background-primary,light-dark(#fff,#171b1f));--field:var(--color-background-secondary,light-dark(#f1f3f5,#252a30));--rule:var(--color-border-secondary,light-dark(#ccd4da,#475159));--blue:light-dark(#135d87,#78c6f1);--green:light-dark(#076350,#79d9b7);--orange:light-dark(#8a451a,#ffbf85)}
+*{box-sizing:border-box;min-width:0}body,h1,h2,p,figure{margin:0}body{background:var(--paper);color:var(--ink);font:15px/1.5 var(--font-sans,system-ui,sans-serif);padding:16px}
+main,section,figure,header,.stack{display:grid;gap:10px}main{max-width:810px;margin:auto;gap:19px}h1{font:500 clamp(25px,4.2vw,34px)/1.11 Georgia,serif;letter-spacing:-.02em}h2{font-size:16px;line-height:1.32}.meta,.soft,figcaption{font-size:13px;color:var(--soft)}.meta{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.11em}
+.row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}.choice{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+button{color:inherit;cursor:pointer;font:inherit;background:var(--paper);border:1px solid var(--rule);border-radius:9px;padding:11px;text-align:left;transition:background .1s}button[aria-pressed=true]{background:var(--field);border-color:var(--blue);box-shadow:inset 0 0 0 1px var(--blue)}button:hover{border-color:var(--blue)}button:focus-visible,a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.host{display:grid;gap:7px}.host b{font-size:14px}.host .num{font-size:clamp(21px,3vw,25px);letter-spacing:-.04em;font-weight:640;line-height:1.2}.green{color:var(--green)}.orange{color:var(--orange)}
+.bar{height:8px;border-radius:2px;display:flex;gap:2px}.bar i{background:var(--green);flex:16}.bar em{background:var(--orange);flex:2}.toggle{display:flex;gap:6px;flex-wrap:wrap}.toggle button{font-size:13px;font-weight:550;padding:6px 10px}
+#board{display:grid;grid-template-columns:repeat(24,1fr);gap:clamp(2px,.45vw,5px)}
+.part{display:grid;gap:3px}.part span{display:block;border-radius:2px;aspect-ratio:1.52;background:var(--green)}.part span.off{background:var(--field);border:1px solid var(--rule)}.part span.skip{background:transparent;border:1px dotted var(--rule)}
+.part span.left{background:var(--orange)}.key{display:inline-flex;gap:5px;align-items:center}.key b{display:inline-block;width:10px;height:10px;border-radius:2px}
+#label{font-variant-numeric:tabular-nums;font-size:15px;font-weight:650}section{border-top:1px solid var(--rule);padding-top:15px}
+#note{font-size:14px}a{color:var(--blue);text-underline-offset:2px}
+@media(max-width:450px){body{font-size:14px}.choice{gap:7px}.host{padding:10px}.soft{font-size:12px}.part span{aspect-ratio:.92}.bar{height:6px}}
+</style></head>
+<body><main>
+<header><div class="meta">Interactive experiment · 32 edges · 144 tokens</div>
+<h1>Can a matching get stuck early?</h1>
+<p>Both examples have a way to use every token. Change one clause and two extra ways to stop appear, each leaving 48 tokens behind.</p></header>
+<div class="stack"><p class="soft">Select a host to inspect its maximal matchings.</p>
+<div class="choice">
+<button class="host" id="A" aria-pressed="false"><b>A · All eight clauses</b><span class="num green">16 of 16</span><span class="soft">perfect matchings</span><span class="bar"><i></i></span><span class="soft">All use six edges</span></button>
+<button class="host" id="B" aria-pressed="true"><b>B · One repeated</b><span class="num orange">16 of 18</span><span class="soft">perfect matchings</span><span class="bar"><i></i><em></em></span><span class="soft">Two use four edges</span></button>
+</div></div>
+<section>
+<div class="row"><h2>Replay the choices</h2><div class="toggle"><button id="full" aria-pressed="true">Full host</button><button id="local" aria-pressed="false">70-token restriction</button></div></div>
+<div class="row"><div class="toggle"><button id="back" aria-label="Previous matching">←</button><button id="next" aria-label="Next matching">→</button></div><span id="number" class="soft"></span></div>
+<figure><div class="row"><span id="label" aria-live="polite"></span><span class="soft" id="remaining"></span></div>
+<div id="board" role="img" aria-label="Token grid with 24 parts"></div>
+<figcaption class="row"><span>One column per part</span><span class="key"><b style="background:var(--green)"></b>Used</span><span class="key"><b style="background:var(--orange)"></b>Unused</span><span class="key" id="removed"><b style="border:1px dotted var(--soft)"></b>Removed</span></figcaption>
+</figure>
+<p id="note"></p>
+</section>
+<section><h2>Why our local test sees the same thing twice</h2>
+<p>Keep just the tokens for one blocking edge and its two alternatives. Both hosts give the same 70 tokens and the same three edges. You can take the blocker alone or take both alternatives. Restoring the other 74 tokens changes which choices can stop.</p>
+<p class="soft">The size bound is 3 × 24 − 2 = 70. The experiment uses the actual supports from the two examples. Each replay checks that every remaining edge meets a chosen one.</p>
+<p class="soft">Research draft · Adapted from <a href="https://arxiv.org/abs/2608.11289">Tao, Yang and Zang</a> to study the question of <a href="https://pagesperso.g-scop.grenoble-inp.fr/~seboa/sebo_files/papers/jalg96cst.pdf#page=19">Caro, Sebő and Tarsi</a>.</p></section>
+</main>
+<script>
+const data={"A":{"n":4,"clauses":[[1,2,3],[1,2,-3],[1,-2,3],[1,-2,-3],[-1,2,3],[-1,2,-3],[-1,-2,3],[-1,-2,-3]],"part_size":6,"rank":24,"token_count":144,"names":[["L",1],["L",-1],["L",2],["L",-2],["L",3],["L",-3],["L",4],["L",-4],["M",0],["F",0,4],["F",0,-4],["M",1],["F",1,4],["F",1,-4],["M",2],["F",2,4],["F",2,-4],["M",3],["F",3,4],["F",3,-4],["M",4],["F",4,4],["F",4,-4],["M",5],["F",5,4],["F",5,-4],["M",6],["F",6,4],["F",6,-4],["M",7],["F",7,4],["F",7,-4]],"edges":[[0,6,12,18,24,30,36,42,48,54,60,66,72,78,84,90,99,105,108,114,120,126,132,138],[0,6,12,18,24,30,36,42,48,54,60,66,72,78,84,90,100,106,108,114,120,126,132,138],[1,7,13,19,25,31,37,43,49,55,61,67,73,79,85,91,96,102,111,117,121,127,133,139],[1,7,13,19,25,31,37,43,49,55,61,67,73,79,85,91,96,102,112,118,121,127,133,139],[2,8,14,20,26,32,38,44,50,56,62,68,74,80,86,92,97,103,109,115,123,129,134,140],[2,8,14,20,26,32,38,44,50,56,62,68,74,80,86,92,97,103,109,115,124,130,134,140],[3,9,15,21,27,33,39,45,51,57,63,69,75,81,87,93,98,104,110,116,122,128,135,141],[3,9,15,21,27,33,39,45,51,57,63,69,75,81,87,93,98,104,110,116,122,128,136,142],[4,11,16,22,28,34,40,46,52,58,64,70,76,82,88,94,99,107,111,119,123,131,137,143],[5,10,17,23,29,35,41,47,53,59,65,71,77,83,89,95,101,105,113,117,125,129,135,141],[5,10,17,23,29,35,41,47,53,59,65,71,77,83,89,95,101,105,113,117,125,129,136,142],[4,10,16,23,28,34,40,46,52,58,64,70,76,82,88,94,99,107,111,119,124,131,137,143],[5,11,17,22,29,35,41,47,53,59,65,71,77,83,89,95,101,105,113,117,125,130,135,141],[5,11,17,22,29,35,41,47,53,59,65,71,77,83,89,95,101,105,113,117,125,130,136,142],[4,10,16,22,28,35,40,46,52,58,64,70,76,82,88,94,99,107,112,119,123,131,137,143],[5,11,17,23,29,34,41,47,53,59,65,71,77,83,89,95,101,105,113,118,125,129,135,141],[5,11,17,23,29,34,41,47,53,59,65,71,77,83,89,95,101,105,113,118,125,129,136,142],[4,10,16,22,28,34,40,47,52,58,64,70,76,82,88,94,99,107,112,119,124,131,137,143],[5,11,17,23,29,35,41,46,53,59,65,71,77,83,89,95,101,105,113,118,125,130,135,141],[5,11,17,23,29,35,41,46,53,59,65,71,77,83,89,95,101,105,113,118,125,130,136,142],[4,10,16,22,28,34,40,46,52,59,64,70,76,82,88,94,100,107,111,119,123,131,137,143],[5,11,17,23,29,35,41,47,53,58,65,71,77,83,89,95,101,106,113,117,125,129,135,141],[5,11,17,23,29,35,41,47,53,58,65,71,77,83,89,95,101,106,113,117,125,129,136,142],[4,10,16,22,28,34,40,46,52,58,64,71,76,82,88,94,100,107,111,119,124,131,137,143],[5,11,17,23,29,35,41,47,53,59,65,70,77,83,89,95,101,106,113,117,125,130,135,141],[5,11,17,23,29,35,41,47,53,59,65,70,77,83,89,95,101,106,113,117,125,130,136,142],[4,10,16,22,28,34,40,46,52,58,64,70,76,83,88,94,100,107,112,119,123,131,137,143],[5,11,17,23,29,35,41,47,53,59,65,71,77,82,89,95,101,106,113,118,125,129,135,141],[5,11,17,23,29,35,41,47,53,59,65,71,77,82,89,95,101,106,113,118,125,129,136,142],[4,10,16,22,28,34,40,46,52,58,64,70,76,82,88,95,100,107,112,119,124,131,137,143],[5,11,17,23,29,35,41,47,53,59,65,71,77,83,89,94,101,106,113,118,125,130,135,141],[5,11,17,23,29,35,41,47,53,59,65,71,77,83,89,94,101,106,113,118,125,130,136,142]],"supplied_perfect":[1,3,5,6,8,10],"blocking_triple":[8,0,2],"maximal_matchings":[[0,2,4,6,29,31],[0,2,4,7,29,30],[0,2,5,6,26,28],[0,2,5,7,26,27],[0,3,4,6,23,25],[0,3,4,7,23,24],[0,3,5,6,20,22],[0,3,5,7,20,21],[1,2,4,6,17,19],[1,2,4,7,17,18],[1,2,5,6,14,16],[1,2,5,7,14,15],[1,3,4,6,11,13],[1,3,4,7,11,12],[1,3,5,6,8,10],[1,3,5,7,8,9]]},"B":{"n":4,"clauses":[[1,2,3],[1,2,-3],[1,-2,3],[1,-2,-3],[-1,2,3],[-1,2,-3],[-1,-2,3],[1,2,3]],"part_size":6,"rank":24,"token_count":144,"names":[["L",1],["L",-1],["L",2],["L",-2],["L",3],["L",-3],["L",4],["L",-4],["M",0],["F",0,4],["F",0,-4],["M",1],["F",1,4],["F",1,-4],["M",2],["F",2,4],["F",2,-4],["M",3],["F",3,4],["F",3,-4],["M",4],["F",4,4],["F",4,-4],["M",5],["F",5,4],["F",5,-4],["M",6],["F",6,4],["F",6,-4],["M",7],["F",7,4],["F",7,-4]],"edges":[[0,6,12,18,24,30,36,42,48,54,60,66,72,78,84,90,99,105,108,114,120,126,132,138],[0,6,12,18,24,30,36,42,48,54,60,66,72,78,84,90,100,106,108,114,120,126,132,138],[1,7,13,19,25,31,37,43,49,55,61,67,73,79,85,91,96,102,111,117,121,127,133,139],[1,7,13,19,25,31,37,43,49,55,61,67,73,79,85,91,96,102,112,118,121,127,133,139],[2,8,14,20,26,32,38,44,50,56,62,68,74,80,86,92,97,103,109,115,123,129,134,140],[2,8,14,20,26,32,38,44,50,56,62,68,74,80,86,92,97,103,109,115,124,130,134,140],[3,9,15,21,27,33,39,45,51,57,63,69,75,81,87,93,98,104,110,116,122,128,135,141],[3,9,15,21,27,33,39,45,51,57,63,69,75,81,87,93,98,104,110,116,122,128,136,142],[4,11,16,22,28,34,40,46,52,58,64,70,76,82,88,94,99,107,111,119,123,131,137,143],[5,10,17,23,29,35,41,47,53,59,65,71,77,83,89,95,101,105,113,117,125,129,135,141],[5,10,17,23,29,35,41,47,53,59,65,71,77,83,89,95,101,105,113,117,125,129,136,142],[4,10,16,23,28,34,40,46,52,58,64,70,76,82,88,94,99,107,111,119,124,131,137,143],[5,11,17,22,29,35,41,47,53,59,65,71,77,83,89,95,101,105,113,117,125,130,135,141],[5,11,17,22,29,35,41,47,53,59,65,71,77,83,89,95,101,105,113,117,125,130,136,142],[4,10,16,22,28,35,40,46,52,58,64,70,76,82,88,94,99,107,112,119,123,131,137,143],[5,11,17,23,29,34,41,47,53,59,65,71,77,83,89,95,101,105,113,118,125,129,135,141],[5,11,17,23,29,34,41,47,53,59,65,71,77,83,89,95,101,105,113,118,125,129,136,142],[4,10,16,22,28,34,40,47,52,58,64,70,76,82,88,94,99,107,112,119,124,131,137,143],[5,11,17,23,29,35,41,46,53,59,65,71,77,83,89,95,101,105,113,118,125,130,135,141],[5,11,17,23,29,35,41,46,53,59,65,71,77,83,89,95,101,105,113,118,125,130,136,142],[4,10,16,22,28,34,40,46,52,59,64,70,76,82,88,94,100,107,111,119,123,131,137,143],[5,11,17,23,29,35,41,47,53,58,65,71,77,83,89,95,101,106,113,117,125,129,135,141],[5,11,17,23,29,35,41,47,53,58,65,71,77,83,89,95,101,106,113,117,125,129,136,142],[4,10,16,22,28,34,40,46,52,58,64,71,76,82,88,94,100,107,111,119,124,131,137,143],[5,11,17,23,29,35,41,47,53,59,65,70,77,83,89,95,101,106,113,117,125,130,135,141],[5,11,17,23,29,35,41,47,53,59,65,70,77,83,89,95,101,106,113,117,125,130,136,142],[4,10,16,22,28,34,40,46,52,58,64,70,76,83,88,94,100,107,112,119,123,131,137,143],[5,11,17,23,29,35,41,47,53,59,65,71,77,82,89,95,101,106,113,118,125,129,135,141],[5,11,17,23,29,35,41,47,53,59,65,71,77,82,89,95,101,106,113,118,125,129,136,142],[4,10,16,22,28,34,40,46,52,58,64,70,76,82,88,95,99,107,111,119,123,131,137,143],[5,11,17,23,29,35,41,47,53,59,65,71,77,83,89,94,101,105,113,117,125,129,135,141],[5,11,17,23,29,35,41,47,53,59,65,71,77,83,89,94,101,105,113,117,125,129,136,142]],"supplied_perfect":[1,3,5,6,8,10],"blocking_triple":[8,0,2],"maximal_matchings":[[0,2,4,6],[0,2,4,7],[0,2,5,6,26,28],[0,2,5,7,26,27],[0,3,4,6,23,25],[0,3,4,7,23,24],[0,3,5,6,20,22],[0,3,5,7,20,21],[1,2,4,6,17,19],[1,2,4,7,17,18],[1,2,5,6,14,16],[1,2,5,7,14,15],[1,3,4,6,11,13],[1,3,4,7,11,12],[1,3,5,6,8,10],[1,3,5,6,29,31],[1,3,5,7,8,9],[1,3,5,7,29,30]]}};
+const el=id=>document.getElementById(id);
+let host='B',local=false,idx=0;
+function draw(){
+ const f=data[host], [e,a,b]=f.blocking_triple;
+ const options=local?[[e],[a,b]]:[...f.maximal_matchings].sort((x,y)=>x.length-y.length);
+ idx=(idx+options.length)%options.length;
+ const chosen=options[idx];
+ const kept=new Set(local?f.blocking_triple.flatMap(id=>f.edges[id]):Array.from({length:f.token_count},(_,i)=>i));
+ const used=new Set(chosen.flatMap(i=>f.edges[i]));
+ if(used.size!==chosen.length*f.rank||[...used].some(i=>!kept.has(i))||f.edges.some(edge=>edge.every(x=>kept.has(x)&&!used.has(x))))throw Error('Invalid matching');
+ const gap=kept.size-used.size;
+ for(const id of ['A','B','full','local']) el(id).setAttribute('aria-pressed',String(id===host||id===(local?'local':'full')));
+ el('number').textContent='Matching '+(idx+1)+' of '+options.length;
+ el('label').textContent=chosen.length+(chosen.length===1?' edge':' edges')+' · '+used.size+' of '+kept.size+' used';
+ el('remaining').textContent=gap?gap+' tokens left':'Perfect coverage';
+ el('remaining').className=gap?'orange':'green';
+ el('removed').style.display=local?'inline-flex':'none';
+ el('board').setAttribute('aria-label',used.size+' tokens used and '+gap+' tokens left on '+kept.size+' tokens');
+ el('board').replaceChildren();
+ for(let col=0;col<f.rank;col++){
+   const strip=document.createElement('div');strip.className='part';
+   for(let row=0;row<f.part_size;row++){
+     const p=col*f.part_size+row,s=document.createElement('span');
+     s.className=used.has(p)?'taken':kept.has(p)?'left':'skip';s.title='Token '+p+' · '+(used.has(p)?'used':kept.has(p)?'unused':'removed');
+     strip.append(s);
+   }
+   el('board').append(strip);
+ }
+ el('note').textContent=local?(idx===0?'The marker blocks both alternatives. All 46 unused tokens together cannot form another legal edge.':'The two alternatives are disjoint. Together they block the marker.'):
+   (gap?'These four literal choices satisfy every clause. Every other edge now overlaps a chosen edge.':'These six disjoint edges use every token. Four encode a truth assignment. The other two come from a false clause.');
+}
+for(const key of ['A','B'])el(key).onclick=()=>{host=key;idx=0;draw()};
+el('local').onclick=()=>{local=true;idx=0;draw()};
+el('full').onclick=()=>{local=false;idx=0;draw()};
+el('back').onclick=()=>{idx--;draw()};el('next').onclick=()=>{idx++;draw()};draw();
+</script></body></html>

@@ -1,0 +1,4 @@
+Reduction checks {'formulas': 902, 'independent token traversals': 805, 'maximal matchings': 28513, 'satisfiable': 884, 'strong edge checks': 18, 'unsatisfiable': 18}
+Exact cover tests 6196 DP truth table checks 4
+Four-token families 32768 hereditary failures 30878
+All checks passed.
