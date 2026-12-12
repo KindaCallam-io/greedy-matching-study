@@ -1,3 +1,5 @@
+> **Research branch.** The [follow-up study](followup/README.md) proposes exact classifications for [six strong clique problems](followup/SIX.md), including [the unrestricted edge coverage problem](followup/GATE.md). The three-result draft below is preserved at the [private pre-release](https://github.com/KindaCallam-io/greedy-matching-study/releases/tag/v0.1.0-draft.1). Its scope statements concern that earlier version.
+
 # Can every maximal matching be perfect?
 
 **Research draft · 12 December 2026 · AI-assisted · No external peer review · Priority unverified**

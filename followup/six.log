@@ -1,0 +1,6 @@
+Partitions and universal vertex {'alpha<=2': 172, 'graphs': 1252, 'localizable': 207}
+Positive-only padding, unintended strong cliques 6
+Both signs supplied {'SAT': 254, 'UNSAT': 1, 'graphs': 510}
+Palette 3..6, source order 3 colourings 6 robust True
+Palette 3..6, source order 10 colourings 12 robust False
+Palette 3..6, source order 6 colourings 0 robust False

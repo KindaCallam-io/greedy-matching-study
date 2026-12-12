@@ -1,0 +1,10 @@
+Full answer trees through depth 3 32906
+3-colourable=True SAT=False vertices 3706 maximal cliques 1936 nonedges 6852325 uncovered 0
+Vertex variant 3-colourable=True SAT=False vertices 2745 uncovered 0
+3-colourable=True SAT=True vertices 3703 maximal cliques 1936 nonedges 6841268 uncovered 0
+Vertex variant 3-colourable=True SAT=True vertices 2742 uncovered 0
+3-colourable=False SAT=False vertices 11626 maximal cliques 6736 nonedges 67535485 uncovered 0
+Vertex variant 3-colourable=False SAT=False vertices 8265 uncovered 0
+3-colourable=False SAT=True vertices 11623 maximal cliques 6736 nonedges 67500668 uncovered 1
+Vertex variant 3-colourable=False SAT=True vertices 8262 uncovered 1
+Complete four-case test, nonedges 148729746 vertex variant vertices 22014

@@ -1,0 +1,4 @@
+n 4 clauses 1 outcomes 16 labels 83 duplicate supports 3 half partitions 218 full adjacency and cliques True
+n 7 clauses 4 outcomes 146 labels 2382 duplicate supports 108 half partitions 10174 full adjacency and cliques True
+n 7 clauses 8 outcomes 128 labels 2706 duplicate supports 520 half partitions 11038 full adjacency and cliques True
+n 9 clauses 4 outcomes 584 labels 15174 duplicate supports 360 half partitions 74466 full adjacency and cliques False

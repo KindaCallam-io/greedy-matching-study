@@ -1,0 +1,4 @@
+Fractional counterexample 125 vertices, 6625 edges passed, no perfect matching
+Five-cycle construction {'sat': 254, 'unsat': 2}
+Ordinary colouring reduction {False: 43, True: 165}
+Single-edge reductions 53 ordered pairs per Boolean operation 2809

@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Which edge escapes every strong clique?</title>
+<style>
+:root{color-scheme:light dark;--fg:var(--color-text-primary,CanvasText);--muted:var(--color-text-secondary,CanvasText);--edge:var(--color-border-primary,GrayText);--sub:var(--color-background-secondary,ButtonFace);--good:var(--color-text-success,light-dark(#086440,#74dcab));--bad:var(--color-text-danger,light-dark(#a52926,#ff9c92));--link:var(--color-text-info,LinkText)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;padding:16px;color:var(--fg);background:var(--color-background-primary,Canvas);font:14px/1.48 var(--font-sans,system-ui,sans-serif)}
+main,header,section,fieldset,article,nav,.stack{display:grid;gap:10px}
+main{max-width:54rem;margin:auto;gap:18px}
+p,h1,h2,fieldset,legend{margin:0;padding:0;border:none}
+h1{font-size:clamp(21px,4vw,30px);line-height:1.16;letter-spacing:-.035em}
+h2,legend{font-size:14px;font-weight:600}
+small,.muted{font-size:13px;color:var(--muted)}
+strong{font-weight:650}
+.kicker{font-size:11px;font-weight:650;text-transform:uppercase;letter-spacing:.11em;color:var(--muted)}
+.choices,.results{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:14px}
+legend{padding-bottom:6px}
+.switch{display:flex;border:1px solid var(--edge);border-radius:var(--border-radius-md,9px);padding:3px;gap:3px}
+button{font:inherit;flex:1;border:0;background:transparent;color:var(--fg);border-radius:var(--border-radius-sm,6px);padding:8px 6px;line-height:1.25;cursor:pointer}
+button[aria-pressed=true]{font-weight:600;background:var(--color-background-inverse,CanvasText);color:var(--color-text-inverse,Canvas)}
+button:focus-visible,summary:focus-visible{outline:2px solid var(--link);outline-offset:3px}
+article{padding:14px;border:1px solid var(--edge);border-radius:var(--border-radius-lg,12px)}
+#answer{font-size:18px;line-height:1.3;letter-spacing:-.02em}
+#answer[data-ok=true]{color:var(--good)}
+#answer[data-ok=false]{color:var(--bad)}
+.results{gap:10px}
+.result{background:var(--sub);border-radius:var(--border-radius-md,8px);padding:10px 12px;display:grid;gap:2px}
+.value{font-size:17px;font-weight:600;font-variant-numeric:tabular-nums}
+summary{cursor:pointer;font-weight:600}
+details[open] summary{margin-bottom:8px}
+nav{display:flex;flex-wrap:wrap;gap:7px 17px;font-size:13px}
+a{color:var(--link);text-underline-offset:3px}
+section{border-top:1px solid var(--edge);padding-top:14px}
+</style></head>
+<body><main>
+<header>
+<div class="kicker">Research draft · Four computed examples</div>
+<h1>Which edge escapes every strong clique?</h1>
+<p>A strong clique meets every maximal independent set. We built a graph where every edge except one is guaranteed a place in a strong clique. The two inputs decide what happens to that last edge, <b>uv</b>.</p>
+</header>
+<div class="choices">
+<fieldset><legend>Can graph A use just three colours?</legend>
+<div class="switch"><button data-a="1" aria-pressed="false">Yes · Single edge</button><button data-a="0" aria-pressed="true">No · Wheel</button></div></fieldset>
+<fieldset><legend>Can formula B be satisfied?</legend>
+<div class="switch"><button data-b="1" aria-pressed="true">Yes · 7 clauses</button><button data-b="0" aria-pressed="false">No · 8 clauses</button></div></fieldset>
+</div>
+<article aria-live="polite">
+<h2 id="answer" data-ok="false">Only the edge uv is uncovered</h2>
+<p id="why"></p>
+<div class="results"><div class="result"><span class="muted">Edges in strong cliques</span><span class="value" id="edges"></span></div>
+<div class="result"><span class="muted">Separate vertex-cover experiment</span><span class="value" id="vertices"></span></div></div>
+<small id="note"></small>
+</article>
+<section>
+<details><summary>Why the two inputs decide the answer</summary><div class="stack">
+<p>The proof describes the complement graph. A strong clique becomes a choice that hits each maximal clique of the complement exactly once. Requiring both u and v leaves two possible routes.</p>
+<p>A proper colouring of A can supply the required choices everywhere. If B has no satisfying assignment, every assignment falsifies a clause. The clause labels alone can then partition the outcomes and bypass the colouring requirement.</p>
+<p>When B has a satisfying assignment, that outcome forces a plain label. With u and v selected, its copy of the colouring problem has no alternative left. That is where a non-colourable A blocks the edge.</p>
+</div></details>
+<details><summary>What was actually computed?</summary><div class="stack">
+<p>Each switch selects a recorded run. A is a single edge or a five-cycle with a universal centre. B uses all eight sign patterns on three variables or drops the last pattern. The fourth variable is unused.</p>
+<p>The solver enumerated maximal cliques in each complement and checked exact-one constraints. It grouped equivalent pairs across repeated copies. The vertex experiment uses a different graph with one global control.</p>
+<p>These finite examples test the construction. The general classification is a proposed mathematical proof. It has no external peer review or verified priority.</p>
+</div></details>
+<nav><a href="https://github.com/KindaCallam-io/greedy-matching-study/blob/research/strong-clique-bounds/followup/GATE.md">Read the proof</a>
+<a href="https://github.com/KindaCallam-io/greedy-matching-study/blob/research/strong-clique-bounds/followup/SIX.md">All six questions</a>
+<a href="https://github.com/KindaCallam-io/greedy-matching-study/blob/research/strong-clique-bounds/followup/gate.log">Test log</a></nav>
+<small>Private repository · AI-assisted research draft</small>
+</section>
+</main><script>
+const rows={"01":[11623,67500668,8262,1],"00":[11626,67535485,8265,0],"10":[3706,6852325,2745,0],"11":[3703,6841268,2742,0]};
+const state={a:"0",b:"1"};
+const num=x=>x.toLocaleString("en-US");
+const set=(id,t)=>{document.getElementById(id).textContent=t};
+const controls=document.querySelectorAll("button");
+function show(){
+ for(const el of controls){const key=Object.keys(el.dataset)[0];el.setAttribute("aria-pressed",String(el.dataset[key]===state[key]))}
+ const [n,e,v,miss]=rows[state.a+state.b];
+ document.getElementById("answer").dataset.ok=String(!miss);
+ set("answer",miss?"Only the edge uv is uncovered":"Every edge is covered, including uv");
+ set("why",({"01":"The seven clauses permit a satisfying assignment. Covering uv would then force a three-colouring of the wheel. Its rim needs three colours and its centre needs a fourth.","00":"All eight clauses together rule out every assignment. The clause labels can cover every outcome, so the wheel never has to be three-coloured.","10":"Both routes work. The single edge is easy to colour, and every assignment falsifies a clause.","11":"The seven clauses permit a satisfying assignment. The single edge can be coloured, so the forced colouring requirement is met."})[state.a+state.b]);
+ set("edges",num(e-miss)+" of "+num(e));
+ set("vertices",num(v-miss)+" of "+num(v)+" covered");
+ set("note","The edge experiment uses "+num(n)+" vertices. "+(miss?"In the second graph only vertex u fails.":"Every vertex in the second graph is covered."));
+}
+for(const el of controls)el.addEventListener("click",()=>{Object.assign(state,el.dataset);show()});
+show();
+</script></body></html>

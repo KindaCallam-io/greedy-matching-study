@@ -1,0 +1,6 @@
+Two-edge cut 48 proper colourings, 30 uncovered edges
+Petersen line graph 0 proper colourings, 855 uncovered edges
+K3,3 line graph 12 proper colourings, 0 uncovered edges
+Atlas {'EC': 362, 'colour tests': 18, 'false fractional positives outside class': 1, 'graphs': 1252, 'perfect': 1105, 'perfect edges': 10828, 'proper but nonrobust': 0, 'robust': 18, 'uncolourable': 0, 'weakly chordal': 1083}
+Layouts 6544 four-variable multisets, 256 padded subsets and 100 seeded trials
+Passed all checks, including C5 join K2 and the line graph of Petersen.
