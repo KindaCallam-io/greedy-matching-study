@@ -1,2 +1,2 @@
-General partition transfer {'inputs': 18, 'lifted pairs': 121075, 'old positive': 17}
-Weak triangle transfer {'direct': 19, 'nonrobust': 1, 'robust': 18, 'uncolourable': 1, 'union': 5}
+General partition transfer {'GP inputs': 17, 'inputs': 18, 'lifted pairs': 121075}
+Weak triangle transfer {'direct': 19, 'negative union': 1, 'nonrobust': 1, 'robust': 18, 'uncolourable': 1, 'union': 6}

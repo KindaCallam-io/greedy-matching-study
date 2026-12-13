@@ -1,20 +1,16 @@
 # Greedy Matchings and Strong Cliques
 
-**Callam Ingram · v0.2.0-draft.1 · Research draft for comment**
+**Callam Ingram · v0.3.0-draft.1 · Private review branch**
 
-This edition brings the original matching manuscript together with the strong clique study, two offline demonstrations and a new exploratory appendix. It includes proofs, executable examples, recorded test results, selected Lean proofs and proof exports. [Read the manuscript](output/pdf/greedy-matchings-and-strong-cliques.pdf) or [browse the study](README.md).
+This edition organizes the [research](README.md) as five manuscripts and a guided offline tour. The [previous combined manuscript](output/pdf/greedy-matchings-and-strong-cliques.pdf) is preserved as a historical snapshot of v0.2.0-draft.1. Its review status, evidence and presentation predate the revisions.
 
-## Changes since v0.1.0-draft.1
+## Changes for reviewers
 
-* The graph study proposes an exact general complexity bound for Strong Clique Edge Cover and a classification across six related problems.
-* A short triangle-condition argument addresses a conjecture of Kloks, Lee, Liu and Müller. It adapts work of Tao, Yang and Zang.
-* New, separately labelled arguments address normal graph recognition and equistability under complementation. The latter includes an explicit 270-vertex graph. A table connects the proposed results to questions catalogued by Boros, Gurvich and Milanič.
-* The repository now includes a citation file, [contribution statement](CONTRIBUTIONS.md), independent test implementations and reproduction instructions.
+- The [literature audit](papers/audit/README.md) compares 18 classifications to prior work. It identifies a direct deduction from published CIS hardness and an unresolved fixed-edge record.
+- The [guide](explore.html) shows how a greedy choice changes the outcome and why a five-cycle forces a colour. It indexes all 19 historical entries.
+- The complement tests now check an explicit positive weighting, all forced values on the seed and the exact half-weight certificate. The proofs explain connectivity after deletion, define edge simpliciality and include the seed obstruction.
+- The transfer suite adds a negative control for the disjoint union and complementary join. The normality suite includes the [Lean reduction](extensions/Normality.lean) from the internal review alongside the local cycle implication.
 
-## Review requested
+## Scope
 
-AI systems produced substantial mathematical, programming and editorial work under Callam Ingram's direction. The two internal AI reviews covered earlier snapshots. The new appendix has not had a separate referee review. No external peer review or priority is claimed.
-
-Particularly useful checks include the pair cases in the [coverage construction](followup/GATE.md), the [five-cycle argument](extensions/NORMAL.md), and the [support bound and perturbation proof](extensions/COMPLEMENT.md). Reports of earlier equivalent proofs are welcome.
-
-To reproduce the results, extract the archive and follow the [commands in the README](README.md#reproduce-the-checks). The [manifest](SHA256SUMS) records a SHA-256 digest for each distributed file except itself. The optional full census takes longer than the default run.
+Two additional AI reviews covered the applications at 774bdfd. They identified wording and evidence issues. The assembled manuscripts have no external peer review. A reader assessing novelty should check the unresolved source in the audit before attributing priority. See [AI involvement](CONTRIBUTIONS.md) and the [replay instructions](README.md#reproduce-the-checks).

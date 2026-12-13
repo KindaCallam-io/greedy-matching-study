@@ -1,6 +1,6 @@
 # The six strong clique problems
 
-**Callam Ingram · Research draft v0.2.0-draft.1 · [AI contributions](../CONTRIBUTIONS.md) · No external peer review · Priority unverified**
+**Callam Ingram · Research draft v0.3.0-draft.1 · [AI contributions](../CONTRIBUTIONS.md) · No external peer review · Priority unverified**
 
 We use the six decision problems of [Hujdurović, Milanič and Ries (HMR), §1.1](https://arxiv.org/pdf/1808.08817#page=2). A clique is strong if it meets every maximal independent set. In a cover, different cliques can overlap. In a partition they are pairwise disjoint and cover the vertices. The two verification questions take an extra input. The other four take just the graph.
 

@@ -95,19 +95,44 @@ def second():
     # Five independent directions exhaust the kernel because the odd
     # cycle alone gives full row rank. Small positive chord values work.
     assert all(10 + sum(d[i] for d in directions) > 0 for i in range(9))
-    fixed = []
+    # The vector (1/2 on the cycle, 0 on chords) solves every star
+    # equation. A set annihilating the kernel has the same value there
+    # as at every positive solution. Store twice that value as an integer.
+    twice_base = [1] * 9 + [0] * 5
+    assert all(sum(twice_base[i] for i in s) == 2 for s in stars)
+    # Exact positive witness from the second internal referee. Its order
+    # is the cycle 12,...,91 followed by the five chords above.
+    weight = [566687,333123,579667,237321,605114,374363,538427,
+              404198,412790,20523,100190,87210,183012,57375]
+    scale = 10**6
+    assert len(weight) == 14 and min(weight) > 0
+    fixed = {}
+    unit = set()
     for mask in range(1, 1 << 14):
         s = frozenset(i for i in range(14) if mask >> i & 1)
+        value = sum(weight[i] for i in s)
+        if value == scale:
+            unit.add(s)
         if all(sum(d[i] for i in s) == 0 for d in directions):
-            fixed.append((s, sum(i < 9 for i in s)))
-    assert {s for s, weight in fixed if weight == 2} == stars
-    assert (frozenset([8, 11]), 1) in fixed
+            fixed[s] = sum(twice_base[i] for i in s)
+            assert 2 * value == scale * fixed[s]
+    forced_unit = {s for s, twice in fixed.items() if twice == 2}
+    assert unit == forced_unit == stars
+    pair = frozenset([8, 11])
+    assert fixed.get(pair) == 1
+    # The alternating sum of the nine incidence rows equals twice the
+    # indicator of the distinguished pair. The signs sum to one.
+    signs = [1,-1,1,-1,1,-1,1,-1,1]
+    assert sum(signs) == 1
+    for i, (u, v) in enumerate(cycle + chords):
+        assert signs[u-1] + signs[v-1] == 2 * int(i in pair)
     old, groups = line_with_blocks(f, 5)
     h = attach(old)
     check_layout(h, old, groups)
     assert len(h) == 960
-    print("G14 seed subsets", (1 << 14)-1, "forced unit sets", len(stars),
-          "forced half pair verified, lifted order", len(h))
+    print("G14 seed subsets", (1 << 14)-1, "constant subsets", len(fixed),
+          "forced unit sets", len(forced_unit), "positive witness unit sets", len(unit),
+          "pair in half-units", fixed[pair], "lifted order", len(h))
 
 
 if __name__ == "__main__":

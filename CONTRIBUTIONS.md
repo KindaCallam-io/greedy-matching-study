@@ -1,6 +1,6 @@
 # Authorship, AI use and prior work
 
-**Callam Ingram · Greedy Matchings and Strong Cliques · v0.2.0-draft.1**
+**Callam Ingram · Greedy Matchings and Strong Cliques · v0.3.0-draft.1**
 
 ## Who did what
 
@@ -9,6 +9,8 @@
 **OpenAI ChatGPT and Codex** provided substantive mathematical and technical contributions. AI systems proposed reductions and counterexamples, developed the proofs, searched and interpreted the literature, wrote the manuscript and software, produced the Lean formalizations and demonstrations, ran computational checks and revised the arguments. This contribution extended to core research ideas. In particular, the proposed normal graph and complement constructions in the extensions were generated during an AI-led search at Ingram's request.
 
 **Two separately prompted AI reviewers**, identified in the project as GPT-6.3 Astra and Claude Fable, examined earlier snapshots. They challenged assumptions, reported tests and identified corrections, including a mismatch between the first description of the slot layout and a Lean hypothesis. The Astra review also contributed a fractional counterexample. The [matching review](REVIEW.md) and [graph review scope](followup/README.md#proof-and-review-boundary) describe what was checked. These are internal AI reports. They do not constitute independent human peer review. Neither reviewer examined the new [applications](extensions/README.md) as part of those reports.
+
+Two additional Claude reviewers separately reconstructed the applications on snapshot 774bdfd. They found no counterexample to those arguments and suggested clarifications and stronger tests. An internal AI reviewer also supplied the rational witness checked in `extensions/test_complement.py`. The paper series incorporates revisions after review. Its final presentation has not received human peer review. The literature screening, organization and editing were AI-assisted.
 
 ## Reading the claims
 

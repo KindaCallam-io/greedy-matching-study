@@ -1,6 +1,6 @@
 # Strong clique coverage and localizability
 
-**Callam Ingram · Research draft v0.2.0-draft.1 · [AI contributions](../CONTRIBUTIONS.md) · No external peer review · Priority unverified**
+**Callam Ingram · Research draft v0.3.0-draft.1 · [AI contributions](../CONTRIBUTIONS.md) · No external peer review · Priority unverified**
 
 [Hujdurović, Milanič and Ries, §7](https://arxiv.org/pdf/1808.08817#page=19) left the complexity of recognizing general partition graphs open for general graphs and weakly chordal graphs. Our draft proposes $\Theta_2^P$-completeness in general and coNP-completeness on weakly chordal graphs. It also gives NP-completeness for every fixed independence number at least three and a polynomial algorithm at most two.
 

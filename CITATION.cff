@@ -5,7 +5,7 @@ title: "Greedy Matchings and Strong Cliques"
 authors:
   - family-names: Ingram
     given-names: Callam
-version: "0.2.0-draft.1"
+version: "0.3.0-draft.1"
 repository-code: "https://github.com/KindaCallam-io/greedy-matching-study"
 keywords:
   - graph recognition
@@ -19,7 +19,7 @@ preferred-citation:
   authors:
     - family-names: Ingram
       given-names: Callam
-  version: "0.2.0-draft.1"
+  version: "0.3.0-draft.1"
   year: 2026
   url: "https://github.com/KindaCallam-io/greedy-matching-study"
   notes: "AI-assisted research draft. No external peer review. See CONTRIBUTIONS.md for the division of work."

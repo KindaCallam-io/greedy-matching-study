@@ -1,8 +1,8 @@
 # Additional applications to graph recognition
 
-**Callam Ingram · Research draft v0.2.0-draft.1 · [AI contributions](../CONTRIBUTIONS.md)**
+**Callam Ingram · Research draft v0.3.0-draft.1 · [AI contributions](../CONTRIBUTIONS.md)**
 
-These are **new exploratory arguments**. The two earlier AI reviews did not cover this appendix. The complexity results use polynomial many-one reductions. All graphs are finite, simple, explicitly represented and nonempty.
+Two AI reviewers examined the applications in snapshot 774bdfd. See the [entry-by-entry audit](../papers/audit/README.md) for prior work and open attribution questions. The complexity results use polynomial many-one reductions. All graphs are finite, simple, explicitly represented and nonempty.
 
 ## Two short starting points
 
@@ -13,17 +13,17 @@ These are **new exploratory arguments**. The two earlier AI reviews did not cove
 
 [Boros, Gurvich and Milanič (BGM), Figure 1 and §9](https://arxiv.org/pdf/1505.05683#page=24) reported 19 recognition problems as open at the time of writing. Here is our accounting of those entries, **including previously known answers**. Rows group related problems. For a property $P$, “both” tests $P(G)$ and $P(\overline G)$, while “either” tests their inclusive disjunction. A single test applies only to $G$.
 
-| Property | Tests counted | Classification in this draft | Basis |
+| Property | Tests counted | Proposed classification | Basis |
 | --- | ---: | --- | --- |
 | CIS | 1 | coNP-complete | [Tao, Yang and Zang](https://arxiv.org/abs/2608.11289), prior result |
 | Quasi CIS | 1 | coNP-complete | §1 below |
-| Triangle condition, equistability, strong equistability | 9 | coNP-complete | Single, both and either for each, §1 |
+| Triangle condition, equistability, strong equistability | 9 | coNP-complete | [Single](../followup/TRIANGLE.md) and [membership](../followup/RESULTS.md#5-three-recognition-consequences). Both and either in §1 |
 | General partition (semi-weakly CIS) | 3 | $\Theta_2^P$-complete | Single, both and either, §2 |
 | Weakly CIS | 1 | NP-complete | §3 |
 | Weakly triangle | 3 | NP-complete | Single, both and either, §3 |
 | Normal | 1 | NP-complete | [Separate proof](NORMAL.md) |
 
-The table records dependencies, not a count of original discoveries. Several entries are immediate consequences of the same reduction. A defect in the [unrestricted lower bound](../followup/GATE.md) would affect all three general partition classifications. The other rows do not require that bound. No assertion is made that any question remained open until this draft.
+The table records dependencies, not a count of original discoveries. Several entries are immediate consequences of the same reduction. All three general partition classifications rely on the [unrestricted lower bound](../followup/GATE.md) and the [rank upper bound](../followup/RESULTS.md#4-the-unrestricted-problem). The other rows do not require that bound. No assertion is made that any question remained open until this draft.
 
 ## 1. Two complementary tests and quasi CIS
 
@@ -43,7 +43,7 @@ Write GP for general partition recognition, equivalent to asking whether every e
 
 A strong clique of $\overline J$ is a stable set meeting every maximal clique in $J$. Its old members project to a strong clique of $G$, with at most one copy per vertex. Conversely from any strong clique of $G$, take one copy per member and add exactly the tips of edges with neither end selected. This is stable in $J$ and meets every required clique. If $\overline J$ is GP, applying projection to two old copies of the ends of each edge of $G$ proves GP for $G$.
 
-Suppose $G$ is GP. Prescribe two nonadjacent vertices of $J$. The prescribed old vertices project to a clique of size at most two in $G$. Extend that clique to a strong clique using GP, using a singleton for an isolate or any strong clique if nothing is prescribed. Keep the prescribed old copies. Each prescribed tip forbids its two old neighbors and none of them was prescribed. In each other group at most four of five copies are forbidden. Select available copies and complete by the tip rule. This meets the prescription, so $\overline J$ is GP. This also shows the proposed hardness for GP on complements of edge-simplicial graphs.
+Suppose $G$ is GP. Prescribe two nonadjacent vertices of $J$. The prescribed old vertices project to a clique of size at most two in $G$. Extend that clique to a strong clique using GP, using a singleton for an isolate or any strong clique if nothing is prescribed. Keep the prescribed old copies. Each prescribed tip forbids its two old neighbors and none of them was prescribed. In each other group at most four of five copies are forbidden. Select available copies and complete by the tip rule. This meets the prescription, so $\overline J$ is GP. The construction gives hardness on complements of edge-simplicial graphs. In the sense of [BGM, p. 4](https://arxiv.org/pdf/1505.05683#page=4), each edge of $J$ belongs to a clique that is the closed neighborhood of a vertex, here the corresponding tip. Multiple maximal cliques through an edge are allowed. Four copies would fail even for a one-vertex input. The tips on disjoint edges of the old four-clique would forbid all its vertices.
 
 ## 3. Weakly triangle and weakly CIS
 
@@ -57,8 +57,8 @@ The same sets and all triangles witness weakly CIS whenever the nonedge test pas
 
 ## Verification and search limits
 
-Run `python3 -B extensions/replay.py` from the root with NetworkX installed. Add `--full` for the complete direct normality census and `--lean` to type-check the local cycle lemma using the follow-up toolchain. These tests have their own [scope and review status](../CONTRIBUTIONS.md).
+Run `python3 -B extensions/replay.py` from the root with NetworkX installed. Add `--full` for the complete direct normality census and `--lean` to type-check the cover equivalence and local cycle lemma using the follow-up toolchain. These tests have their own [scope and review status](../CONTRIBUTIONS.md).
 
-[Tests](test_transfer.py) and [recorded output](transfer.log) cover all nonempty atlas graphs through four vertices for the GP transformations, including direct checks of the lifted pairs. They compare colourings and good sets on small products and use exact-one constraints on all tested products. These computations do not certify polynomial-time reductions. See also [the normal graph tests](test_normal.py) and [the complement tests](test_complement.py).
+[Tests](test_transfer.py) and [recorded output](transfer.log) cover all nonempty atlas graphs through four vertices for the GP transformations, including direct checks of the lifted pairs. Of the 18 GP inputs, one is negative. The colouring tests include six edgeless inputs, twelve robust inputs with edges, one colourable nonrobust graph and one uncolourable graph. The union and complementary join now include the ten-vertex nonrobust case as a negative control. They compare colourings and good sets on small products and use exact-one constraints on all tested products. These computations do not certify polynomial-time reductions. See also [the normal graph tests](test_normal.py) and [the complement tests](test_complement.py).
 
 The literature review used selected web and arXiv searches for weakly CIS, weakly triangle, semi-weakly CIS, (2,2)-CIS, quasi CIS, normal covers in the sense of Körner, equistability under complementation and restricted forms of Orlin's conjecture. Names have collisions, including clique-normal hypergraphs and unrelated robust-colouring objectives. The review did not establish priority. Please report earlier proofs, independently check the coverage quantifiers, and distinguish recognition questions from the structural implications in BGM §9.

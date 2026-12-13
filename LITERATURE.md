@@ -11,6 +11,17 @@ Literature check on 12 December 2026. No equivalent uniform partite hardness sta
 * A. Hujdurović, M. Milanič and B. Ries, [Detecting strong cliques](https://arxiv.org/pdf/1808.08817#page=19), Discrete Mathematics 342 (2019), 2738–2750, [DOI](https://doi.org/10.1016/j.disc.2019.06.010). The paper distinguishes six questions. The result here concerns Strong Clique Edge Cover. Strong Clique Partition, where a partition is supplied for verification, already has a coNP-completeness result there.
 * A. Hujdurović, M. Milanič and B. Ries, [Graphs vertex-partitionable into strong cliques](https://arxiv.org/abs/1609.06961), Discrete Mathematics 341 (2018), 1392–1405. Existence of a partition into strong cliques is a separate problem.
 
+## Recognition audit
+
+The [entry-by-entry audit](papers/audit/README.md) updates the earlier searches and records unresolved overlap, known results and restrictions. The earlier search logs below and in the verification directory describe individual passes only.
+
+## Sources for the graph applications
+
+* [Boros, Gurvich and Milanič, §§2–4, Figure 1 and §9](https://arxiv.org/pdf/1505.05683) give the terminology, recognition list and both-sides question. Section 7.12 separately discusses whether the inclusion in both-sides equistability is strict and whether at least one side has to be general partition.
+* [Milanič and Trotignon, §4](https://arxiv.org/pdf/1407.1670#page=9) refuted the unrestricted conjectures. The second example uses their Figure 2 seed. The question in this appendix imposes an extra condition on the complement.
+* [Jackson, Theorem 5.1](https://arxiv.org/pdf/1512.03127#page=21) gives robust three-colourability hardness with every edge in exactly one triangle.
+* [Minimal normal graph covers](https://arxiv.org/abs/1601.01129) concerns normality in the sense of Körner. We invite references to earlier recognition results under this definition.
+
 ## What remains worth checking
 
 1. Has a journal revision, thesis, technical report or post-August 2026 preprint already made either deduction from the CIS construction?

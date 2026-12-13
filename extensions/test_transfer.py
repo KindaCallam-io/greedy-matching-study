@@ -43,7 +43,7 @@ def gp_checks():
         assert bool(stable_transversal_pairs(nx.complement(joined))) == bool(old)
         assert stable_transversal_pairs(joined)
         stats["inputs"] += 1
-        stats["old positive"] += not old
+        stats["GP inputs"] += not old
         stats["lifted pairs"] += len(j)*(len(j)-1)//2 - len(j.edges)
     print("General partition transfer", dict(sorted(stats.items())))
 
@@ -93,7 +93,10 @@ def robust_checks():
                 assert all(s.intersection(c) for s in good for c in nx.find_cliques(d))
                 assert weak_triangle(nx.complement(d))[0]
             totals["direct"] += 1
-        if len(h) <= 4:
+        if len(h) <= 4 or h is t:
+            if h is t:
+                assert len(legal) == 12 and not robust
+                totals["negative union"] += 1
             both = nx.disjoint_union(d, nx.complement(d))
             assert weak_triangle(both)[0] == robust
             assert weak_triangle(nx.complement(both))[0] == robust

@@ -1,31 +1,37 @@
 # Greedy Matchings and Strong Cliques
 
-**Callam Ingram** · Research draft **v0.2.0-draft.1** · Prepared 12 December 2026
+**Callam Ingram** · Five research drafts · v0.3.0-draft.1 · December 2026
 
-**Can a sequence of valid choices get stuck even when a perfect solution exists?** Two hypergraphs here have the same small obstruction. In one, all 16 maximal matchings are perfect. In the other, two extra matchings stop early and leave 48 of 144 tokens unused. This distinction leads to recognition problems about matchings, strong cliques and graph complements.
+[Start with the interactive tour](explore.html) · [Browse the five papers](#five-papers) · [Check the literature](papers/audit/README.md) · [Reproduce the checks](#reproduce-the-checks) · [AI contributions](CONTRIBUTIONS.md)
 
-[Read the manuscript](output/pdf/greedy-matchings-and-strong-cliques.pdf) · [Authorship and AI use](CONTRIBUTIONS.md) · [Citation](CITATION.cff) · [Release notes](RELEASE.md)
+**Can a valid move prevent a perfect solution?** In the graph below a move uses three arrows of the form $x \to y$, $x \to z$, $y \to w$, with four distinct vertices. Each arrow can be used once. Two choices from the very same start have different endings.
 
-> **Research status.** Callam Ingram directed the project. AI systems developed substantial parts of the mathematical arguments, wrote the code and text, and reviewed earlier drafts. There has been no external peer review. Priority is unverified. The proofs below are proposals open to correction.
+![On the left, ab, ac and bd block every further move. On the right, ab, ac and cg leave bd, bf and dh available for a second move.](guide/six.svg)
 
-## Start with a question
+The left choice is **maximal** because nothing else fits. The right choice is **maximum** because no collection can contain more than two moves. It is also **perfect** because it uses every arrow. This distinction led from rewriting experiments to questions about matching, graph recognition and complementary graphs.
 
-| Question | Proposed answer | Where to check |
-| --- | --- | --- |
-| Is every maximal matching perfect? | coNP-complete for explicitly listed uniform partite hypergraphs of variable rank, even with a supplied perfect matching and individual edge extendibility | [Theorem 1](PROOF.md#2-main-theorem) |
-| Is there a perfect matching and do all maximal matchings have equal size? | DP-complete for unrestricted rank with mixed edge sizes | [Theorem 3](PROOF.md#4-mixed-edge-sizes) |
-| Does every edge belong to a clique meeting every maximal independent set? | $\Theta_2^P$-complete in general, coNP-complete on weakly chordal graphs | [Upper bound](followup/RESULTS.md#4-the-unrestricted-problem) · [Lower bound](followup/GATE.md) · [Six problems](followup/SIX.md) |
-| Is testing the triangle condition coNP-complete? | Yes, even on weakly chordal graphs | [Short proof](followup/TRIANGLE.md) · [2003 conjecture](https://doi.org/10.1007/978-3-540-39890-5_24) |
+> **Research status** · These are proposed proofs. AI systems contributed substantially to the mathematics, writing, code and internal review under Callam Ingram's direction. External peer review and publication priority remain outstanding. The [audit](papers/audit/README.md) distinguishes established results, corollaries and unresolved overlap.
 
-The first two questions agree on uniform inputs. DP here means the class of intersections of an NP and a coNP language. The original [graph hardness proof](PROOF.md#3-general-partition-graphs) gives the lower bound of coNP-hardness. The follow-up uses a different construction for the proposed exact general bound.
+## Five papers
 
-## New exploratory applications
+| Start with a question | Read the argument | Inspect the evidence |
+|---|---|---|
+| **01** Can every greedy choice be completed? | [Perfect hypergraph matching](papers/01-matchings/README.md) · [PDF](papers/01-matchings/paper.pdf) | [Two example inputs](examples/) · [Verification](verification/README.md) |
+| **02** Does every edge lie in a clique meeting every maximal independent set? | [Strong cliques and general partition](papers/02-cliques/README.md) · [PDF](papers/02-cliques/paper.pdf) | [Six-problem table](followup/SIX.md) · [Coverage construction](followup/GATE.md) |
+| **03** Can weights identify all maximal independent sets? | [Triangle condition and equistability](papers/03-equistability/README.md) · [PDF](papers/03-equistability/paper.pdf) | [Test cases](followup/test_triangle.py) · [Fixed-edge lead](papers/audit/README.md#why-the-distinctions-matter) |
+| **04** Can two covers meet across every pair of sets? | [Normal graphs and related covers](papers/04-covers/README.md) · [PDF](papers/04-covers/paper.pdf) | [Lean equivalence](extensions/Normality.lean) · [1,253-input census](extensions/normal-full.log) |
+| **05** Which properties survive reversing adjacency? | [Equistability and complements](papers/05-complements/README.md) · [PDF](papers/05-complements/paper.pdf) | [270-vertex example](extensions/graph270.json) · [Exact arithmetic](extensions/test_complement.py) |
 
-These additions have **not** received the two earlier AI reviews.
+**First visit?** Try the six arrows and the five-cycle puzzle in the [offline tour](explore.html). GitHub previews HTML as source. Download this branch with **Code → Download ZIP**, extract it and open `explore.html` in a browser. It works without a server or internet connection. All five manuscripts can also be read directly on GitHub.
 
-* [Normal graphs](extensions/NORMAL.md). A five-cycle forces a colouring choice in a pair of intersecting covers. The proposed reduction gives NP-completeness even on connected graphs of diameter at most four and clique number four.
-* [Equistability and complements](extensions/COMPLEMENT.md). A [270-vertex example](extensions/graph270.json) proposes a negative answer to the restricted form of Orlin's conjecture in [Boros, Gurvich and Milanič, §9](https://arxiv.org/pdf/1505.05683#page=24).
-* [Recognition map](extensions/README.md). This traces the 19 entries reported open in that paper to earlier results, the proposed proofs and their corollaries. Several entries use the same argument. The count includes prior work.
+**Reviewing a claim?** The [19-entry map](extensions/README.md) follows Figure 1 of [Boros, Gurvich and Milanič](https://arxiv.org/pdf/1505.05683#page=24). It counts decision problems, including the published CIS theorem. It combines overlapping consequences of a few constructions. Paper 05 answers separate structural questions. See the [source and proof guide](papers/README.md) for shared arguments, terminology and checks.
+
+## How the ideas connect
+
+1. **Local versus global.** A small obstruction settles a question about all restrictions. It cannot alone decide whether a greedy run on the entire input can stop early. The examples below share the same obstruction but disagree on the global answer.
+2. **From matchings to cliques.** Make each hyperedge a vertex. Join two vertices when their hyperedges intersect. Matchings become independent sets, and the hyperedges using any fixed token form a clique. A strong clique meets every maximal independent set. This translates coverage into a graph question.
+3. **Changing the quantifiers.** Requiring a clique to meet every maximal independent set differs from choosing two families that meet across all pairs. Paper 04 shows how the latter can encode a colouring.
+4. **Testing the reverse implication.** A graph can have the required weights without the required cliques. Paper 05 constructs explicit examples even when the complement must pass a weight test too.
 
 ## Try the two offline demonstrations
 
@@ -63,6 +69,6 @@ The [manifest](SHA256SUMS) covers the distribution except itself. See the [match
 
 This project started with graph rewriting. The [local test](PROOF.md#5-where-the-local-algorithm-applies) follows from the structure argument of [Caro, Sebő and Tarsi](https://pagesperso.g-scop.grenoble-inp.fr/~seboa/sebo_files/papers/jalg96cst.pdf). The matching proof adapts [Tao, Yang and Zang's graph](https://arxiv.org/abs/2608.11289). The global classifications concern explicit combinatorial inputs. They do not determine the dynamics of a particular Wolfram rule.
 
-Suggested citation — Ingram, Callam (2026). *Greedy Matchings and Strong Cliques*. AI-assisted research draft, v0.2.0-draft.1. [Repository](https://github.com/KindaCallam-io/greedy-matching-study). Include the commit if citing a development snapshot.
+Suggested citation — Ingram, Callam (2026). *Greedy Matchings and Strong Cliques*. AI-assisted research draft, v0.3.0-draft.1. [Repository](https://github.com/KindaCallam-io/greedy-matching-study). Include the commit if citing a development snapshot.
 
 [Prior work](LITERATURE.md) · [Adversarial review](REVIEW.md) · [AI contributions](CONTRIBUTIONS.md). Counterexamples and earlier references are welcome.

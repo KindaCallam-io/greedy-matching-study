@@ -49,7 +49,8 @@ def main():
             print(log, end="", flush=True)
         if args.lean:
             lean = shutil.which("lean") or str(Path.home() / ".elan" / "bin" / "lean")
-            subprocess.run([lean, "../extensions/Cycle.lean"], cwd=work / "followup", check=True)
+            for proof in ("Cycle.lean", "Normality.lean"):
+                subprocess.run([lean, "../extensions/" + proof], cwd=work / "followup", check=True)
         check(work)
         print(f"Verified {len(files)} distribution files.")
 

@@ -1,0 +1,80 @@
+batch	query	status	rows returned	public endpoint
+data	seed On equistable, split, CIS, and related classes of graphs	returned	1	https://api.openalex.org/works?select=id%2Ctitle%2Cpublication_year%2Cdoi&per_page=200&filter=title.search%3AOn+equistable%2C+split%2C+CIS%2C+and+related+classes+of+graphs
+data	citations W2119925787	returned	15	https://api.openalex.org/works?select=id%2Ctitle%2Cpublication_year%2Cdoi&per_page=200&filter=cites%3AW2119925787&sort=publication_year%3Adesc
+data	seed How difficult is it to recognize CIS graphs	returned	1	https://api.openalex.org/works?select=id%2Ctitle%2Cpublication_year%2Cdoi&per_page=200&filter=title.search%3AHow+difficult+is+it+to+recognize+CIS+graphs
+data	citations W7202369804	returned	1	https://api.openalex.org/works?select=id%2Ctitle%2Cpublication_year%2Cdoi&per_page=200&filter=cites%3AW7202369804&sort=publication_year%3Adesc
+data	seed On the recognition of general partition graphs	returned	1	https://api.openalex.org/works?select=id%2Ctitle%2Cpublication_year%2Cdoi&per_page=200&filter=title.search%3AOn+the+recognition+of+general+partition+graphs
+data	citations W1497440123	returned	20	https://api.openalex.org/works?select=id%2Ctitle%2Cpublication_year%2Cdoi&per_page=200&filter=cites%3AW1497440123&sort=publication_year%3Adesc
+data	seed Detecting strong cliques	returned	2	https://api.openalex.org/works?select=id%2Ctitle%2Cpublication_year%2Cdoi&per_page=200&filter=title.search%3ADetecting+strong+cliques
+data	citations W2888394449	returned	6	https://api.openalex.org/works?select=id%2Ctitle%2Cpublication_year%2Cdoi&per_page=200&filter=cites%3AW2888394449&sort=publication_year%3Adesc
+data	citations W4392252125	returned	0	https://api.openalex.org/works?select=id%2Ctitle%2Cpublication_year%2Cdoi&per_page=200&filter=cites%3AW4392252125&sort=publication_year%3Adesc
+data	seed Disproving the normal graph conjecture	returned	1	https://api.openalex.org/works?select=id%2Ctitle%2Cpublication_year%2Cdoi&per_page=200&filter=title.search%3ADisproving+the+normal+graph+conjecture
+data	citations W3017092182	returned	4	https://api.openalex.org/works?select=id%2Ctitle%2Cpublication_year%2Cdoi&per_page=200&filter=cites%3AW3017092182&sort=publication_year%3Adesc
+data	seed Complexity results for equistable graphs and related classes	returned	1	https://api.openalex.org/works?select=id%2Ctitle%2Cpublication_year%2Cdoi&per_page=200&filter=title.search%3AComplexity+results+for+equistable+graphs+and+related+classes
+data	citations W2127494080	returned	14	https://api.openalex.org/works?select=id%2Ctitle%2Cpublication_year%2Cdoi&per_page=200&filter=cites%3AW2127494080&sort=publication_year%3Adesc
+data	seed Almost all regular graphs are normal	returned	1	https://api.openalex.org/works?select=id%2Ctitle%2Cpublication_year%2Cdoi&per_page=200&filter=title.search%3AAlmost+all+regular+graphs+are+normal
+data	citations W2252453087	returned	2	https://api.openalex.org/works?select=id%2Ctitle%2Cpublication_year%2Cdoi&per_page=200&filter=cites%3AW2252453087&sort=publication_year%3Adesc
+data	seed Flexible constraint satisfiability and a problem in semigroup theory	returned	2	https://api.openalex.org/works?select=id%2Ctitle%2Cpublication_year%2Cdoi&per_page=200&filter=title.search%3AFlexible+constraint+satisfiability+and+a+problem+in+semigroup+theory
+data	citations W2192468657	returned	10	https://api.openalex.org/works?select=id%2Ctitle%2Cpublication_year%2Cdoi&per_page=200&filter=cites%3AW2192468657&sort=publication_year%3Adesc
+data	citations W4410892294	returned	5	https://api.openalex.org/works?select=id%2Ctitle%2Cpublication_year%2Cdoi&per_page=200&filter=cites%3AW4410892294&sort=publication_year%3Adesc
+data	"OA ""weakly CIS"""	returned	200	https://api.openalex.org/works?select=id%2Ctitle%2Cpublication_year%2Cdoi&per_page=200&search=%22weakly+CIS%22&sort=relevance_score%3Adesc
+data	"OA ""quasi CIS"" graphs"	returned	3	https://api.openalex.org/works?select=id%2Ctitle%2Cpublication_year%2Cdoi&per_page=200&search=%22quasi+CIS%22+graphs&sort=relevance_score%3Adesc
+data	"OA ""weakly triangle"" graphs"	returned	133	https://api.openalex.org/works?select=id%2Ctitle%2Cpublication_year%2Cdoi&per_page=200&search=%22weakly+triangle%22+graphs&sort=relevance_score%3Adesc
+data	"OA ""general partition graphs"" recognition"	returned	17	https://api.openalex.org/works?select=id%2Ctitle%2Cpublication_year%2Cdoi&per_page=200&search=%22general+partition+graphs%22+recognition&sort=relevance_score%3Adesc
+data	"OA ""strong clique edge cover"""	returned	2	https://api.openalex.org/works?select=id%2Ctitle%2Cpublication_year%2Cdoi&per_page=200&search=%22strong+clique+edge+cover%22&sort=relevance_score%3Adesc
+data	"OA ""equistable"" ""recognition"" graphs"	returned	30	https://api.openalex.org/works?select=id%2Ctitle%2Cpublication_year%2Cdoi&per_page=200&search=%22equistable%22+%22recognition%22+graphs&sort=relevance_score%3Adesc
+data	"OA ""normal graphs"" ""Körner"" normality recognition"	returned	2	https://api.openalex.org/works?select=id%2Ctitle%2Cpublication_year%2Cdoi&per_page=200&search=%22normal+graphs%22+%22K%C3%B6rner%22+normality+recognition&sort=relevance_score%3Adesc
+data	"OA ""normal cover"" ""stable sets"" graph normality"	returned	1	https://api.openalex.org/works?select=id%2Ctitle%2Cpublication_year%2Cdoi&per_page=200&search=%22normal+cover%22+%22stable+sets%22+graph+normality&sort=relevance_score%3Adesc
+data	"OA ""triangle condition"" ""equistable"""	returned	6	https://api.openalex.org/works?select=id%2Ctitle%2Cpublication_year%2Cdoi&per_page=200&search=%22triangle+condition%22+%22equistable%22&sort=relevance_score%3Adesc
+data	"OA ""strongly equistable"""	returned	8	https://api.openalex.org/works?select=id%2Ctitle%2Cpublication_year%2Cdoi&per_page=200&search=%22strongly+equistable%22&sort=relevance_score%3Adesc
+data	"OA ""semi-weakly CIS"""	returned	2	https://api.openalex.org/works?select=id%2Ctitle%2Cpublication_year%2Cdoi&per_page=200&search=%22semi-weakly+CIS%22&sort=relevance_score%3Adesc
+data	"OA ""clique"" ""normal graphs"" ""NP-complete"""	returned	58	https://api.openalex.org/works?select=id%2Ctitle%2Cpublication_year%2Cdoi&per_page=200&search=%22clique%22+%22normal+graphs%22+%22NP-complete%22&sort=relevance_score%3Adesc
+data	"zb ""weakly CIS"""	returned	1	https://api.zbmath.org/v1/document/_search?search_string=%22weakly+CIS%22&results_per_page=100
+data	"zb ""quasi CIS"""	missing		https://api.zbmath.org/v1/document/_search?search_string=%22quasi+CIS%22&results_per_page=100
+data	"zb ""weakly triangle"" & graphs"	returned	1	https://api.zbmath.org/v1/document/_search?search_string=%22weakly+triangle%22+%26+graphs&results_per_page=100
+data	"zb ""normal graph"" & ""Körner"""	returned	8	https://api.zbmath.org/v1/document/_search?search_string=%22normal+graph%22+%26+%22K%C3%B6rner%22&results_per_page=100
+data	"zb ""normal graphs"" & cliques"	returned	5	https://api.zbmath.org/v1/document/_search?search_string=%22normal+graphs%22+%26+cliques&results_per_page=100
+data	"zb ""strongly equistable"""	returned	3	https://api.zbmath.org/v1/document/_search?search_string=%22strongly+equistable%22&results_per_page=100
+data	"zb ""general partition graphs"""	returned	9	https://api.zbmath.org/v1/document/_search?search_string=%22general+partition+graphs%22&results_per_page=100
+data	"zb ""triangle condition"" & ""stable sets"""	returned	1	https://api.zbmath.org/v1/document/_search?search_string=%22triangle+condition%22+%26+%22stable+sets%22&results_per_page=100
+data	"zb ""strong clique edge cover"""	missing		https://api.zbmath.org/v1/document/_search?search_string=%22strong+clique+edge+cover%22&results_per_page=100
+data	"zb ""equistable graphs"""	returned	17	https://api.zbmath.org/v1/document/_search?search_string=%22equistable+graphs%22&results_per_page=100
+data	"zb ""semi-weakly CIS"""	missing		https://api.zbmath.org/v1/document/_search?search_string=%22semi-weakly+CIS%22&results_per_page=100
+data	CR recognizing normal graphs Körner graph normality	returned	35	https://api.crossref.org/works?query.title=recognizing+normal+graphs+K%C3%B6rner+graph+normality&rows=35&select=title%2Cpublished%2CDOI
+data	CR weakly CIS graphs recognition quasi CIS	returned	35	https://api.crossref.org/works?query.title=weakly+CIS+graphs+recognition+quasi+CIS&rows=35&select=title%2Cpublished%2CDOI
+data	CR recognition triangle condition equistable graphs	returned	35	https://api.crossref.org/works?query.title=recognition+triangle+condition+equistable+graphs&rows=35&select=title%2Cpublished%2CDOI
+data	CR strong clique edge cover general partition graphs	returned	35	https://api.crossref.org/works?query.title=strong+clique+edge+cover+general+partition+graphs&rows=35&select=title%2Cpublished%2CDOI
+data	CR weakly triangle graphs recognition	returned	35	https://api.crossref.org/works?query.title=weakly+triangle+graphs+recognition&rows=35&select=title%2Cpublished%2CDOI
+extra	DC equistable	returned	3	https://api.datacite.org/dois?query=titles.title%3A%28equistable%29&page%5Bsize%5D=100&sort=-created
+extra	"DC ""CIS graphs"""	returned	4	https://api.datacite.org/dois?query=titles.title%3A%28%22CIS+graphs%22%29&page%5Bsize%5D=100&sort=-created
+extra	"DC ""normal graphs"""	returned	28	https://api.datacite.org/dois?query=titles.title%3A%28%22normal+graphs%22%29&page%5Bsize%5D=100&sort=-created
+extra	"DC ""strong clique"""	returned	6	https://api.datacite.org/dois?query=titles.title%3A%28%22strong+clique%22%29&page%5Bsize%5D=100&sort=-created
+extra	"DC ""general partition graphs"""	returned	0	https://api.datacite.org/dois?query=titles.title%3A%28%22general+partition+graphs%22%29&page%5Bsize%5D=100&sort=-created
+extra	"DC ""weakly triangle"""	returned	0	https://api.datacite.org/dois?query=titles.title%3A%28%22weakly+triangle%22%29&page%5Bsize%5D=100&sort=-created
+extra	"DC ""triangle condition"""	returned	13	https://api.datacite.org/dois?query=titles.title%3A%28%22triangle+condition%22%29&page%5Bsize%5D=100&sort=-created
+extra	"DC ""equistability"""	returned	2	https://api.datacite.org/dois?query=titles.title%3A%28%22equistability%22%29&page%5Bsize%5D=100&sort=-created
+extra	"DC ""normal cover"""	returned	3	https://api.datacite.org/dois?query=titles.title%3A%28%22normal+cover%22%29&page%5Bsize%5D=100&sort=-created
+extra	Zen equistability	missing		https://zenodo.org/api/records?q=equistability&size=40&sort=mostrecent
+extra	"Zen ""weakly CIS"""	missing		https://zenodo.org/api/records?q=%22weakly+CIS%22&size=40&sort=mostrecent
+extra	"Zen ""recognizing normal graphs"""	missing		https://zenodo.org/api/records?q=%22recognizing+normal+graphs%22&size=40&sort=mostrecent
+extra	"Zen ""general partition graphs"""	missing		https://zenodo.org/api/records?q=%22general+partition+graphs%22&size=40&sort=mostrecent
+extra	"Zen ""strong clique"""	missing		https://zenodo.org/api/records?q=%22strong+clique%22&size=40&sort=mostrecent
+extra	"Zen ""triangle condition"""	missing		https://zenodo.org/api/records?q=%22triangle+condition%22&size=40&sort=mostrecent
+extra	"OA ""weakly CIS"""	returned	68	https://api.openalex.org/works?search=%22weakly+CIS%22&select=id%2Ctitle%2Cdoi%2Cpublication_year&per_page=200&page=2
+extra	"OA ""weak CIS"" graphs"	returned	57	https://api.openalex.org/works?search=%22weak+CIS%22+graphs&select=id%2Ctitle%2Cdoi%2Cpublication_year&per_page=200&page=1
+extra	"OA ""equistable graphs"""	returned	33	https://api.openalex.org/works?search=%22equistable+graphs%22&select=id%2Ctitle%2Cdoi%2Cpublication_year&per_page=200&page=1
+extra	"OA ""equistability"" graph"	returned	62	https://api.openalex.org/works?search=%22equistability%22+graph&select=id%2Ctitle%2Cdoi%2Cpublication_year&per_page=200&page=1
+extra	"OA ""strong clique"" ""recognition"""	returned	81	https://api.openalex.org/works?search=%22strong+clique%22+%22recognition%22&select=id%2Ctitle%2Cdoi%2Cpublication_year&per_page=200&page=1
+extra	"OA ""normal graphs"" ""stable sets"""	returned	39	https://api.openalex.org/works?search=%22normal+graphs%22+%22stable+sets%22&select=id%2Ctitle%2Cdoi%2Cpublication_year&per_page=200&page=1
+extra	"OA ""independent neighborhood"" ""triangle"" graphs recognition"	returned	15	https://api.openalex.org/works?search=%22independent+neighborhood%22+%22triangle%22+graphs+recognition&select=id%2Ctitle%2Cdoi%2Cpublication_year&per_page=200&page=1
+extra	"OA ""exact blockers"" ""CIS"" graph"	returned	36	https://api.openalex.org/works?search=%22exact+blockers%22+%22CIS%22+graph&select=id%2Ctitle%2Cdoi%2Cpublication_year&per_page=200&page=1
+extra	"OA ""1-triangle graphs"""	returned	31	https://api.openalex.org/works?search=%221-triangle+graphs%22&select=id%2Ctitle%2Cdoi%2Cpublication_year&per_page=200&page=1
+leads	"OA ""fixed edge triangle"""	returned	3	https://api.openalex.org/works?search=%22fixed+edge+triangle%22&select=id%2Ctitle%2Cdoi%2Cpublication_year&per_page=60
+leads	"OA ""triangle graphs"" ""Dhivya"""	returned	1	https://api.openalex.org/works?search=%22triangle+graphs%22+%22Dhivya%22&select=id%2Ctitle%2Cdoi%2Cpublication_year&per_page=60
+leads	"OA ""triangle condition"" ""Shalu"""	returned	0	https://api.openalex.org/works?search=%22triangle+condition%22+%22Shalu%22&select=id%2Ctitle%2Cdoi%2Cpublication_year&per_page=60
+leads	"OA ""open packing"" ""triangle graphs"""	returned	2	https://api.openalex.org/works?search=%22open+packing%22+%22triangle+graphs%22&select=id%2Ctitle%2Cdoi%2Cpublication_year&per_page=60
+leads	"DC ""triangle graphs"""	returned	100	https://api.datacite.org/dois?query=%22triangle+graphs%22&page%5Bsize%5D=100&sort=-created
+leads	"DC ""triangle condition"""	returned	82	https://api.datacite.org/dois?query=%22triangle+condition%22&page%5Bsize%5D=100&sort=-created
+leads	"DC ""weakly CIS"""	returned	2	https://api.datacite.org/dois?query=%22weakly+CIS%22&page%5Bsize%5D=100&sort=-created
+leads	"DC ""general partition graphs"""	returned	2	https://api.datacite.org/dois?query=%22general+partition+graphs%22&page%5Bsize%5D=100&sort=-created
+leads	"DC ""CIS graphs"""	returned	8	https://api.datacite.org/dois?query=%22CIS+graphs%22&page%5Bsize%5D=100&sort=-created

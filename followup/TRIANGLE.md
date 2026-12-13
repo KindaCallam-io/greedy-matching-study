@@ -1,6 +1,6 @@
 # The triangle condition on weakly chordal graphs
 
-**Callam Ingram · Research draft v0.2.0-draft.1 · [AI contributions](../CONTRIBUTIONS.md) · No external peer review · Priority unverified**
+**Callam Ingram · Research draft v0.3.0-draft.1 · [AI contributions](../CONTRIBUTIONS.md) · No external peer review · Priority unverified**
 
 [Kloks, Lee, Liu and Müller, §5, Conjecture 1](https://doi.org/10.1007/978-3-540-39890-5_24) proposed in 2003 that testing the triangle condition is coNP-complete. The [full text, §5](https://www.researchgate.net/publication/220752588_On_the_Recognition_of_General_Partition_Graphs) states this conjecture immediately before the references. The triangle condition asks whether for **each** maximal independent set $S$ and each edge $ab$ with both ends outside $S$, some vertex of $S$ is adjacent to both $a$ and $b$.
 
@@ -41,6 +41,8 @@ Run `python3 -B test_triangle.py` with NetworkX installed. The [script](test_tri
 The [recorded run](triangle.log) includes every subset of the eight signed clauses on a single triple, a second unsatisfiable formula using two different triples, a repeated clause and eight single-clause deletions. The empty core deliberately retains three unused variables. Of the 266 padded graphs, 263 came from satisfiable formulas and three from unsatisfiable ones. Of 161,168 maximal independent sets, 110,208 passed on every outside edge and 50,960 failed at the designated edge. This finite check tests the construction. The proof above supplies the general argument.
 
 ## Scope and prior work
+
+**Unresolved overlap.** Dhivya R., Nandini A Ayyasamy and Shalu M A have a [November 2026 supplementary record](https://doi.org/10.13140/RG.2.2.11310.75846) concerning the fixed edge triangle condition. We could verify only the metadata. Check the underlying theorem before claiming priority for either the fixed-edge or all-edges result. See the [literature audit](../papers/audit/README.md).
 
 This argument also shows why one construction gives several hardness results. On weakly chordal inputs it separates CIS graphs from graphs failing the triangle condition. Any property that holds on all CIS graphs and implies the triangle condition on these inputs inherits **coNP-hardness**. Membership requires a separate argument. For example, [RESULTS, §5](RESULTS.md#5-three-recognition-consequences) gives the negative certificates for equistability and strong equistability.
 
