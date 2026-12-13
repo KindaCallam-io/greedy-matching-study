@@ -1,6 +1,6 @@
 # Recognizing the triangle condition and equistability
 
-**Callam Ingram** · Paper 03 · Research draft v0.3.0-draft.1 · December 2026
+**Callam Ingram** · [ORCID 0009-0007-1492-0907](https://orcid.org/0009-0007-1492-0907) · Paper 03 · Research draft v0.3.0-draft.1 · December 2026
 
 [PDF](paper.pdf) · [Series](../../README.md) · [Literature audit](../audit/README.md) · [AI contributions](../../CONTRIBUTIONS.md)
 

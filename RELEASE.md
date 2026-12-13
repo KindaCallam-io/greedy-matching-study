@@ -1,6 +1,6 @@
 # Greedy Matchings and Strong Cliques
 
-**Callam Ingram · v0.3.0-draft.1 · AI-assisted research draft**
+**Callam Ingram · [ORCID 0009-0007-1492-0907](https://orcid.org/0009-0007-1492-0907) · v0.3.0-draft.1 · AI-assisted research draft**
 
 This edition organizes the [research](README.md) as five manuscripts and a guided offline tour. The [previous combined manuscript](output/pdf/greedy-matchings-and-strong-cliques.pdf) is preserved as a historical snapshot of v0.2.0-draft.1. Its review status, evidence and presentation predate the revisions.
 

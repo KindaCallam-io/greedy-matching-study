@@ -1,6 +1,6 @@
 # Authorship, AI use and prior work
 
-**Callam Ingram · Greedy Matchings and Strong Cliques · v0.3.0-draft.1**
+**Callam Ingram · [ORCID 0009-0007-1492-0907](https://orcid.org/0009-0007-1492-0907) · Greedy Matchings and Strong Cliques · v0.3.0-draft.1**
 
 ## Who did what
 

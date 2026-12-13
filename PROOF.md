@@ -1,6 +1,6 @@
 # Greedy perfect matchings in uniform partite hypergraphs
 
-**Callam Ingram · Research draft v0.3.0-draft.1 · [AI contributions](CONTRIBUTIONS.md) · No external peer review · Priority unverified**
+**Callam Ingram · [ORCID 0009-0007-1492-0907](https://orcid.org/0009-0007-1492-0907) · Research draft v0.3.0-draft.1 · [AI contributions](CONTRIBUTIONS.md) · No external peer review · Priority unverified**
 
 ## Abstract
 

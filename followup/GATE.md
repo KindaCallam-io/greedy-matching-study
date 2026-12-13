@@ -1,6 +1,6 @@
 # A candidate exact bound for Strong Clique Edge Cover
 
-**Callam Ingram · Research draft v0.3.0-draft.1 · [AI contributions](../CONTRIBUTIONS.md) · No external peer review · Priority unverified**
+**Callam Ingram · [ORCID 0009-0007-1492-0907](https://orcid.org/0009-0007-1492-0907) · Research draft v0.3.0-draft.1 · [AI contributions](../CONTRIBUTIONS.md) · No external peer review · Priority unverified**
 
 **Claim.** General Partition Graph Recognition, also called Strong Clique Edge Cover (EC), is $\Theta_2^P$-complete under polynomial many-one reductions. This argument aims to close the gap in [the first note, §4](RESULTS.md#4-the-unrestricted-problem). The upper bound there uses the rank of augmented maximal stable set equations. Here we give a proposed lower bound.
 

@@ -1,6 +1,6 @@
 # Have the 18 classifications appeared elsewhere?
 
-**Callam Ingram · Research draft · Literature screen through 12 December 2026**
+**Callam Ingram · [ORCID 0009-0007-1492-0907](https://orcid.org/0009-0007-1492-0907) · Research draft · Literature screen through 12 December 2026**
 
 [Research guide](../../README.md) · [Search ledger](queries.tsv) · [Proof map](../../extensions/README.md) · [Contributions](../../CONTRIBUTIONS.md)
 

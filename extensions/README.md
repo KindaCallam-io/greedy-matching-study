@@ -1,6 +1,6 @@
 # Additional applications to graph recognition
 
-**Callam Ingram · Research draft v0.3.0-draft.1 · [AI contributions](../CONTRIBUTIONS.md)**
+**Callam Ingram · [ORCID 0009-0007-1492-0907](https://orcid.org/0009-0007-1492-0907) · Research draft v0.3.0-draft.1 · [AI contributions](../CONTRIBUTIONS.md)**
 
 Two AI reviewers examined the applications in snapshot 774bdfd. See the [entry-by-entry audit](../papers/audit/README.md) for prior work and open attribution questions. The complexity results use polynomial many-one reductions. All graphs are finite, simple, explicitly represented and nonempty.
 

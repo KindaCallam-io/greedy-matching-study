@@ -26,7 +26,7 @@
 
 ## Build and cite
 
-Edit the modules linked above. From the repository root, use Python 3.10 or later to run the following commands. The first two rebuild the Markdown manuscripts and local guide. The last two are optional and require Python Playwright with Chromium. PDF rendering also uses Pandoc with MathML. Set CHROMIUM to a local headless Chromium executable if needed.
+Edit the modules linked above. From the repository root, use Python 3.10 or later to run the following commands. The first two rebuild the Markdown manuscripts and local guide. The last two are optional and require Python Playwright with Chromium. PDF rendering also uses Pandoc with MathML and pypdf for author metadata. Set CHROMIUM to a local headless Chromium executable if needed.
 
 ```sh
 python3 -B papers/assemble.py
@@ -37,4 +37,4 @@ python3 -B guide/check.py
 
 Use `python3 -B papers/assemble.py --check` to compare the current manuscripts with their modules. PDF pagination and metadata can vary by platform. [Recorded checksums](../SHA256SUMS) refer to the supplied files. The [research tests](../README.md#reproduce-the-checks) run independently of typesetting.
 
-Cite **Callam Ingram**, the individual paper title, the version and commit, and describe it as an AI-assisted research draft. The [contribution statement](../CONTRIBUTIONS.md) distinguishes the contributions of the project director, AI systems and cited authors. There is no external peer review or claim to publication priority.
+Cite **Callam Ingram** ([ORCID 0009-0007-1492-0907](https://orcid.org/0009-0007-1492-0907)), the individual paper title, the version and commit, and describe it as an AI-assisted research draft. The [contribution statement](../CONTRIBUTIONS.md) distinguishes the contributions of the project director, AI systems and cited authors. There is no external peer review or claim to publication priority.

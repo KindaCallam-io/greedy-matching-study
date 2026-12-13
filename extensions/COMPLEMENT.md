@@ -1,6 +1,6 @@
 # Equistability on both sides of complementation
 
-**Callam Ingram · Research draft v0.3.0-draft.1 · [AI contributions](../CONTRIBUTIONS.md)**
+**Callam Ingram · [ORCID 0009-0007-1492-0907](https://orcid.org/0009-0007-1492-0907) · Research draft v0.3.0-draft.1 · [AI contributions](../CONTRIBUTIONS.md)**
 
 **Proposed answer to a published question.** [Boros, Gurvich and Milanič (BGM), §9, p. 24](https://arxiv.org/pdf/1505.05683#page=24) ask if a graph and its complement must both be general partition graphs when both are equistable. We propose a negative answer even when **both are strongly equistable**. The example has 270 vertices. Two separately prompted AI reviewers checked an earlier version. We make no claim of minimal order or priority.
 

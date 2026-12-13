@@ -5,6 +5,7 @@ title: "Greedy Matchings and Strong Cliques"
 authors:
   - family-names: Ingram
     given-names: Callam
+    orcid: "https://orcid.org/0009-0007-1492-0907"
 version: "0.3.0-draft.1"
 repository-code: "https://github.com/KindaCallam-io/greedy-matching-study"
 keywords:
@@ -19,6 +20,7 @@ preferred-citation:
   authors:
     - family-names: Ingram
       given-names: Callam
+      orcid: "https://orcid.org/0009-0007-1492-0907"
   version: "0.3.0-draft.1"
   year: 2026
   url: "https://github.com/KindaCallam-io/greedy-matching-study"

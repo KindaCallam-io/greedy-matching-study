@@ -1,6 +1,6 @@
 # Recognizing normal graphs by a five-cycle construction
 
-**Callam Ingram · Research draft v0.3.0-draft.1 · [AI contributions](../CONTRIBUTIONS.md)**
+**Callam Ingram · [ORCID 0009-0007-1492-0907](https://orcid.org/0009-0007-1492-0907) · Research draft v0.3.0-draft.1 · [AI contributions](../CONTRIBUTIONS.md)**
 
 Two separately prompted AI reviewers checked an earlier version of this argument. It uses the colour choices from the [strong clique study](../followup/RESULTS.md#3-a-different-obstruction-at-independence-number-three) but does not depend on its complexity classifications.
 

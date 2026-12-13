@@ -1,6 +1,6 @@
 # The triangle condition on weakly chordal graphs
 
-**Callam Ingram · Research draft v0.3.0-draft.1 · [AI contributions](../CONTRIBUTIONS.md) · No external peer review · Priority unverified**
+**Callam Ingram · [ORCID 0009-0007-1492-0907](https://orcid.org/0009-0007-1492-0907) · Research draft v0.3.0-draft.1 · [AI contributions](../CONTRIBUTIONS.md) · No external peer review · Priority unverified**
 
 [Kloks, Lee, Liu and Müller, §5, Conjecture 1](https://doi.org/10.1007/978-3-540-39890-5_24) proposed in 2003 that testing the triangle condition is coNP-complete. The [full text, §5](https://www.researchgate.net/publication/220752588_On_the_Recognition_of_General_Partition_Graphs) states this conjecture immediately before the references. The triangle condition asks whether for **each** maximal independent set $S$ and each edge $ab$ with both ends outside $S$, some vertex of $S$ is adjacent to both $a$ and $b$.
 

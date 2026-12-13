@@ -1,6 +1,6 @@
 # Greedy Matchings and Strong Cliques
 
-**Callam Ingram** · Five research drafts · v0.3.0-draft.1 · December 2026
+**Callam Ingram** · [ORCID 0009-0007-1492-0907](https://orcid.org/0009-0007-1492-0907) · Five research drafts · v0.3.0-draft.1 · December 2026
 
 [Start with the interactive tour](explore.html) · [Browse the five papers](#five-papers) · [Check the literature](papers/audit/README.md) · [Reproduce the checks](#reproduce-the-checks) · [AI contributions](CONTRIBUTIONS.md)
 
@@ -69,6 +69,6 @@ The [manifest](SHA256SUMS) covers the distribution except itself. See the [match
 
 This project started with graph rewriting. The [local test](PROOF.md#5-where-the-local-algorithm-applies) follows from the structure argument of [Caro, Sebő and Tarsi](https://pagesperso.g-scop.grenoble-inp.fr/~seboa/sebo_files/papers/jalg96cst.pdf). The matching proof adapts [Tao, Yang and Zang's graph](https://arxiv.org/abs/2608.11289). The global classifications concern explicit combinatorial inputs. They do not determine the dynamics of a particular Wolfram rule.
 
-Suggested citation — Ingram, Callam (2026). *Greedy Matchings and Strong Cliques*. AI-assisted research draft, v0.3.0-draft.1. [Repository](https://github.com/KindaCallam-io/greedy-matching-study). Include the commit if citing a development snapshot.
+Suggested citation — [Ingram, Callam](https://orcid.org/0009-0007-1492-0907) (2026). *Greedy Matchings and Strong Cliques*. AI-assisted research draft, v0.3.0-draft.1. [Repository](https://github.com/KindaCallam-io/greedy-matching-study). Include the commit if citing a development snapshot.
 
 [Prior work](LITERATURE.md) · [Adversarial review](REVIEW.md) · [AI contributions](CONTRIBUTIONS.md). Counterexamples and earlier references are welcome.
