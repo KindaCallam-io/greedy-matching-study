@@ -1,6 +1,6 @@
 # Strong clique edge covers across three graph classes
 
-**Working research note · 12 December 2026 · AI-assisted · New arguments under review**
+**Callam Ingram · Research draft v0.2.0-draft.1 · [AI contributions](../CONTRIBUTIONS.md) · No external peer review · Priority unverified**
 
 This note extends [the earlier matching draft](../PROOF.md). None of these claims has external peer review or established publication priority. All graphs are finite, simple and undirected. We take them nonempty to avoid vacuous weight conventions. A stable set is an independent set. Maximal always means maximal by inclusion.
 

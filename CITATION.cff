@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite Callam Ingram's research draft and identify the exact version or commit you used. The proofs are proposed results. See CONTRIBUTIONS.md for substantive AI involvement."
+type: software
+title: "Greedy Matchings and Strong Cliques"
+authors:
+  - family-names: Ingram
+    given-names: Callam
+version: "0.2.0-draft.1"
+repository-code: "https://github.com/KindaCallam-io/greedy-matching-study"
+keywords:
+  - graph recognition
+  - hypergraph matching
+  - computational complexity
+  - strong cliques
+  - equistability
+preferred-citation:
+  type: report
+  title: "Greedy Matchings and Strong Cliques"
+  authors:
+    - family-names: Ingram
+      given-names: Callam
+  version: "0.2.0-draft.1"
+  year: 2026
+  url: "https://github.com/KindaCallam-io/greedy-matching-study"
+  notes: "AI-assisted research draft. No external peer review. See CONTRIBUTIONS.md for the division of work."

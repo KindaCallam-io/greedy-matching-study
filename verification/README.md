@@ -32,7 +32,7 @@ lean -o Mixed.olean Mixed.lean
 lean Audit.lean
 ```
 
-From a release checkout, `python3 -B verification/reproduce.py --full --node --lean` runs all suites in a temporary copy and compares regenerated files with the manifest. It requires Python 3.10+, Node, a POSIX shell and the Lean tools below. Leave off flags for components you do not have. The default uses Python alone.
+From a release checkout, `python3 -B verification/reproduce.py --full --node --lean` runs the matching suites in a temporary copy and compares regenerated files with the manifest. It requires Python 3.10+, Node, a POSIX shell and the Lean tools below. Leave off flags for components you do not have. The default uses Python alone.
 
 A complete formal replay with leanchecker, leanchecker-paranoid, leanexport and nanoda_bin available uses `sh check.sh`. This regenerates Proof.ndjson. With only Nanoda available, run `nanoda_bin nanoda.json` on the provided export. The [recorded replay](lean.log) includes the permitted standard Lean axioms and 763 checked declarations. These are declarations, not separate research theorems.
 

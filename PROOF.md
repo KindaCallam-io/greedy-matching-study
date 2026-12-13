@@ -1,6 +1,6 @@
 # Greedy perfect matchings in uniform partite hypergraphs
 
-**Research draft · 12 December 2026 · AI-assisted · No external peer review · Priority unverified**
+**Callam Ingram · Research draft v0.2.0-draft.1 · [AI contributions](CONTRIBUTIONS.md) · No external peer review · Priority unverified**
 
 ## Abstract
 
@@ -102,7 +102,7 @@ For a satisfying assignment, its literal labels form a maximal independent set. 
 
 Thus the same polynomial map reduces the restricted 3-UNSAT language to the graph recognition problem. The universal claim in the negative direction concerns **all** cliques through the marker edge, including cliques not represented by tokens. A strong clique in a finite graph is maximal, since a vertex adjacent to every member could otherwise be extended to a maximal independent set missing the clique.
 
-This is a short consequence of the earlier graph construction. In fact the positive direction also follows directly from assertion (12) in Tao, Yang and Zang. The argument proves hardness only. It gives neither a matching upper complexity bound nor a result for weakly chordal graphs.
+This is a short consequence of the earlier graph construction. In fact the positive direction also follows directly from assertion (12) in Tao, Yang and Zang. This argument alone proves hardness. The [structural and rank arguments](followup/RESULTS.md) and [separate lower bound](followup/GATE.md) address weak chordality and the proposed exact complexity.
 
 ## 4. Mixed edge sizes
 

@@ -15,8 +15,8 @@ Literature check on 12 December 2026. No equivalent uniform partite hardness sta
 
 1. Has a journal revision, thesis, technical report or post-August 2026 preprint already made either deduction from the CIS construction?
 2. Is there a different prior reduction for perfect coverage under the terms random matchability, matching extendability, greedy exact cover or line graphs of hypergraphs? The draft does not assume the graph's entire set of maximal cliques can be enumerated efficiently.
-3. What is the upper complexity bound matching the general partition hardness result? Given a graph edge, verifying that a particular clique is strong already has a universal quantifier. We do not infer coNP membership just from the reduction.
-4. Can the construction be restricted further without contradicting known tractability results? The rank grows in our instances. The conflict graphs are not asserted to be weakly chordal.
+3. Does the [proposed upper bound](followup/RESULTS.md#4-the-unrestricted-problem) match every step of the [new lower bound](followup/GATE.md)? Given a graph edge, verifying that a particular clique is strong already has a universal quantifier. We do not infer coNP membership just from the reduction.
+4. Can the construction be restricted further without contradicting known tractability results? The rank grows in our instances. The [structural lemma](followup/RESULTS.md#1-a-weakly-chordal-reduction) now addresses weak chordality.
 
 ## Search coverage
 

@@ -1,6 +1,6 @@
 # Strong clique coverage and localizability
 
-**Working research draft · 12 December 2026 · AI-assisted · External peer review and priority checks outstanding**
+**Callam Ingram · Research draft v0.2.0-draft.1 · [AI contributions](../CONTRIBUTIONS.md) · No external peer review · Priority unverified**
 
 [Hujdurović, Milanič and Ries, §7](https://arxiv.org/pdf/1808.08817#page=19) left the complexity of recognizing general partition graphs open for general graphs and weakly chordal graphs. Our draft proposes $\Theta_2^P$-completeness in general and coNP-completeness on weakly chordal graphs. It also gives NP-completeness for every fixed independence number at least three and a polynomial algorithm at most two.
 
@@ -10,7 +10,7 @@
 * [Triangle condition](TRIANGLE.md) gives a short proof addressing Conjecture 1 of Kloks, Lee, Liu and Müller, with a separate discussion of priority.
 * [Interactive cases](coverage.html) is a self-contained offline page. Download it and open it locally to compare the four recorded experiments.
 
-The [original matching pre-release](https://github.com/KindaCallam-io/greedy-matching-study/releases/tag/v0.1.0-draft.1) contains only the earlier three results. This separate branch extends the second one. All statements in the earlier draft about limits of its proof refer to that draft.
+The [original matching pre-release](https://github.com/KindaCallam-io/greedy-matching-study/releases/tag/v0.1.0-draft.1) contains only the earlier three results. This edition extends the second one. See the [new exploratory applications](../extensions/README.md) for later arguments. All statements in the earlier draft about limits of its proof refer to that draft.
 
 ## Why the proposed bound is exact
 
@@ -27,7 +27,7 @@ python3 -B replay.py
 python3 -B replay.py --lean
 ```
 
-To examine a single suite run its script directly. To regenerate the Lean export in this directory run `sh check.sh`. The replay checks the [branch manifest](../SHA256SUMS) before and after the run.
+To examine a single suite run its script directly. To regenerate the Lean export in this directory run `sh check.sh`. The replay checks the [distribution manifest](../SHA256SUMS) before and after the run.
 
 | Test | Recorded scope |
 | --- | --- |
