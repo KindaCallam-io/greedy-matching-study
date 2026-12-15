@@ -1,0 +1,233 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in,top=.88in,bottom=.95in]{geometry}
+\usepackage{amsmath,amssymb,hyperref}
+\hypersetup{hidelinks,pdftitle={Recognizing normal graphs is NP-complete},pdfauthor={Callam Ingram}}
+\setlength{\parindent}{1.15em}
+\setlength{\parskip}{2pt}
+\setlength{\emergencystretch}{1.5em}
+\newcommand{\finish}{{\unskip\nobreak\hfill\penalty50\hskip.6em\hbox{}\nobreak\hfill\(\square\)\parfillskip=0pt\finalhyphendemerits=0\par}}
+\newcommand{\NP}{\mathrm{NP}}
+\newcommand{\C}{\mathcal C}
+\newcommand{\Sfam}{\mathcal S}
+\newcommand{\vertex}[2]{\put(#1,#2){\makebox(0,0){$\bullet$}}}
+\newcommand{\lab}[3]{\put(#1,#2){\makebox(0,0){\small $#3$}}}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Recognizing normal graphs is NP-complete\par}
+\vspace{8pt}
+{\large Callam Ingram}\\[3pt]
+{\small \href{https://orcid.org/0009-0007-1492-0907}{ORCID 0009-0007-1492-0907}
+\quad $\cdot$ \quad Research draft, 15 December 2026}
+\end{center}
+\begin{abstract}
+We reduce three-colourability to recognition of normal graphs. A five-cycle
+forces the clique cover to include a designated four-clique at each input
+vertex. A single independent set then encodes a proper colouring. The
+reduction gives connected graphs of diameter at most four and clique
+number four. Every positive output admits a normal cover with exactly four independent sets.
+\end{abstract}
+
+\section{The recognition problem}
+All graphs are finite, simple and undirected. A \emph{normal cover} of $G$
+consists of a family $\C$ of cliques and a family $\Sfam$ of independent
+sets. Each family covers $V(G)$, and $C\cap S\ne\varnothing$ for all
+$C\in\C$ and $S\in\Sfam$. Such intersections have size one. Members of a
+single family may overlap. A graph is \emph{normal} if it admits such a cover.
+
+K\"orner introduced normal graphs as an extension of perfect graphs
+\cite{korner}. The distinction has an information-theoretic interpretation.
+For a distribution $P$ on $V(G)$, write $H(P)$ for its Shannon entropy and
+$H(G,P)$ for graph entropy. The equality
+\[
+ H(G,P)+H(\overline G,P)=H(P)
+\]
+holds for every $P$ exactly when $G$ is perfect. It holds for \emph{some}
+$P$ positive on every vertex exactly when $G$ is normal
+\cite[Theorems A and B]{kst}. Thus recognition also decides whether such
+a distribution exists. Full support matters since a point mass always
+gives equality.
+
+De Simone and K\"orner \cite{dk} conjectured that excluding $C_5,C_7$ and
+$\overline{C_7}$ as induced subgraphs would suffice for normality.
+Harutyunyan, Pastor and Thomass\'e \cite{hpt} disproved this conjecture.
+Berry and Wagler \cite{bw} gave linear-time recognition algorithms for
+$1$-trees and cacti. Gajser and Mohar \cite{gm} studied bounds on the sizes
+of cliques and independent sets in normal covers. Boros, Gurvich and
+Milani\v{c} \cite[Fig.~1 and \S9]{bgm} listed the complexity of recognizing
+normal graphs among their open questions.
+
+\medskip
+\noindent\textbf{Theorem.} \emph{Deciding whether a graph is normal is
+$\NP$-complete, even for connected graphs of diameter at most four and
+clique number exactly four.}
+
+\smallskip
+\noindent\textit{Membership in $\NP$.}
+For each vertex retain one member of each family containing it. These
+subfamilies preserve all required intersections, so at most $2|V(G)|$ sets
+suffice. Verification takes polynomial time. Distances and enumeration of
+four- and five-vertex subsets also test the graph restrictions in polynomial time.
+
+\smallskip
+\noindent\textit{Idea of the reduction.}
+The input to recognition is the graph alone. To encode a colouring, one
+would like an independent set to meet one prescribed clique per input
+vertex. The difficulty is that a normal cover is free to omit those
+cliques. A five-cycle at each input vertex forces their inclusion.
+Sharing one vertex among the cycles ensures that a single independent
+set makes all the colour choices simultaneously.
+
+\newpage
+\section{Construction}
+We reduce from three-colourability \cite{gjs}. We may assume the input
+$X$ is nonempty and $K_4$-free. Replace an empty graph by one vertex.
+If $X$ contains a $K_4$, replace it by a five-cycle with one additional
+vertex adjacent to the whole cycle. The original graph needs at least four colours. So does its replacement, since
+the cycle needs three colours and the additional vertex needs a fourth.
+The replacement contains no $K_4$.
+
+Start $G$ with an edge $rq$. For each $i\in V(X)$ add seven new vertices
+$p_i,a_i,b_i,c_i,t_{i,0},t_{i,1},t_{i,2}$. Form the cycle
+$r p_i a_i b_i c_i r$ and the clique $K_i=\{p_i,t_{i,0},t_{i,1},t_{i,2}\}$.
+For each $ij\in E(X)$ add $t_{i,k}t_{j,k}$ for $k\in\{0,1,2\}$.
+There are no other edges.
+
+\begin{center}
+\setlength{\unitlength}{1pt}
+\begin{picture}(330,100)
+\linethickness{.67pt}
+\put(17,76){\line(1,0){73}}
+\put(90,76){\line(2,-1){56}}
+\put(146,48){\line(-1,-2){16}}
+\put(130,16){\line(-1,0){80}}
+\put(50,16){\line(-1,2){16}}
+\put(34,48){\line(2,1){56}}
+\put(146,48){\line(2,1){80}}
+\put(146,48){\line(2,-1){80}}
+\put(146,48){\line(1,0){160}}
+\put(226,8){\line(0,1){80}}
+\put(226,8){\line(2,1){80}}
+\put(226,88){\line(2,-1){80}}
+\vertex{17}{76}\lab{8}{77}{q}
+\vertex{90}{76}\lab{90}{86}{r}
+\vertex{34}{48}\lab{24}{48}{c_i}
+\vertex{50}{16}\lab{43}{7}{b_i}
+\vertex{130}{16}\lab{136}{7}{a_i}
+\vertex{146}{48}\lab{147}{60}{p_i}
+\vertex{226}{88}\lab{245}{89}{t_{i,0}}
+\vertex{226}{8}\lab{245}{9}{t_{i,1}}
+\vertex{306}{48}\lab{321}{48}{t_{i,2}}
+\end{picture}\\
+{\small Figure 1. One piece of $G$. All pieces use the same $r$ and $q$.
+The crossing inside $K_i$ is not a vertex.}
+\end{center}
+
+For $n=|V(X)|$ and $m=|E(X)|$, the construction uses $7n+2$ vertices
+and $11n+3m+1$ edges. Every vertex is within two steps of $r$, so $G$
+is connected and has diameter at most four. No edge of a displayed cycle
+belongs to a triangle. A clique containing $q$ has size at most two.
+A clique of size at least three containing $p_i$ lies in $K_i$.
+A clique of choice vertices from different pieces uses just one colour
+index and projects to a clique of $X$, so it has size at most three.
+Hence $\omega(G)=4$.
+
+\section{Extracting a colouring}
+Suppose $G$ has a normal cover $(\C,\Sfam)$. Enlarge every member of $\C$
+to a maximal clique. This preserves coverage and every required intersection.
+
+\medskip
+\noindent\textbf{Lemma.} \emph{For each $i$, the only cycle edges in the
+enlarged family are $a_i b_i$ and $b_i c_i$.}
+
+\smallskip
+\noindent\textit{Proof.} Two disjoint edges of the same five-cycle cannot
+both be chosen. Take a member of $\Sfam$ containing the fifth vertex.
+It excludes both neighbours of that vertex, one endpoint of each edge.
+Meeting both edges forces the other two endpoints, which are adjacent.
+
+Thus chosen edges on this cycle meet pairwise. There are at most two,
+since three pairwise intersecting edges require a triangle or a common
+endpoint of degree at least three within the cycle. Each of $a_i,b_i,c_i$
+can only be covered by its incident cycle edges. The only pair covering
+all three is $a_i b_i,b_i c_i$.\finish
+
+\smallskip
+Neither cycle edge at $p_i$ is available. Its only remaining maximal
+clique is $K_i$, which must therefore be chosen. Now take \emph{one}
+$S\in\Sfam$ containing $r$. It excludes every $p_i$ and meets every $K_i$,
+so it contains exactly one $t_{i,f(i)}$ for each $i$. If $ij\in E(X)$ then
+$f(i)\ne f(j)$ by independence. Thus $f$ is a proper three-colouring.
+
+\newpage
+\section{Constructing a cover}
+Conversely, let $f:V(X)\to\{0,1,2\}$ be a proper colouring. Choose the cliques
+\[
+ \C=\{\{r,q\}\}\ \cup\!
+ \bigcup_{i\in V(X)}\!\big\{K_i,\{a_i,b_i\},\{b_i,c_i\}\big\}.
+\]
+These cover all vertices. Write $u_i^d=t_{i,(f(i)+d)\bmod 3}$.
+Construct four sets by taking the shared vertex in each row of the
+table together with the indicated vertices for \emph{every} $i$.
+The last four columns give the intersections with the chosen cliques.
+
+\begin{center}
+\renewcommand{\arraystretch}{1.24}
+\begin{tabular}{ccc|cccc}
+Set & Shared & At each $i$ & $rq$ & $a_i b_i$ & $b_i c_i$ & $K_i$\\ \hline
+$A$ & $q$ & $p_i,b_i$ & $q$ & $b_i$ & $b_i$ & $p_i$\\
+$B$ & $q$ & $a_i,c_i,u_i^0$ & $q$ & $a_i$ & $c_i$ & $u_i^0$\\
+$D_1$ & $r$ & $b_i,u_i^1$ & $r$ & $b_i$ & $b_i$ & $u_i^1$\\
+$D_2$ & $r$ & $b_i,u_i^2$ & $r$ & $b_i$ & $b_i$ & $u_i^2$
+\end{tabular}
+\end{center}
+
+Within a piece the entries of each row are independent and avoid all
+neighbours of the shared vertex in that row. Across pieces, only choices
+with equal colour indices at adjacent input vertices could conflict.
+Adding a common $d$ modulo three preserves unequal colours. Hence each
+row is independent. The three shifts cover every choice vertex, and
+the table accounts for all remaining vertices. This gives a normal cover
+and completes the polynomial reduction.\finish
+
+\medskip
+\noindent\textbf{Corollary.} \emph{Under the same graph restrictions it is
+also $\NP$-complete to decide whether a normal cover exists with at most
+four independent sets.}
+
+\smallskip
+\noindent\textit{Proof.} The same reduction works, and the certificate
+argument preserves the bound. Every cover of a four-clique by independent
+sets needs at least four sets, so the bound is attained on all positive
+outputs of the reduction.\finish
+
+\medskip
+\noindent{\small\textbf{Disclosure.} Callam Ingram directed this investigation.
+AI systems contributed substantially to the construction, proofs, writing
+and internal checks. This draft has not undergone independent peer review.}
+
+\begingroup\small
+\begin{thebibliography}{9}
+\setlength{\itemsep}{1pt}
+\bibitem{korner} J. K\"orner. An extension of the class of perfect graphs.
+\emph{Studia Sci. Math. Hungar.} 8 (1973), 405--409.
+\bibitem{kst} J. K\"orner, G. Simonyi and Zs. Tuza.
+\href{https://www.renyi.hu/~simonyi/kst.pdf}{Perfect couples of graphs}.
+\emph{Combinatorica} 12 (1992), 179--192.
+\bibitem{dk} C. De Simone and J. K\"orner. On the odd cycles of normal graphs.
+\emph{Discrete Appl. Math.} 94 (1999), 161--169.
+\bibitem{hpt} A. Harutyunyan, L. Pastor and S. Thomass\'e.
+Disproving the normal graph conjecture. \href{https://arxiv.org/abs/1508.05487}{arXiv:1508.05487}.
+\bibitem{bw} A. Berry and A. Wagler.
+\href{https://doi.org/10.1007/s00373-017-1868-2}{The normal graph conjecture for two classes of sparse graphs}.
+\emph{Graphs Combin.} 34 (2018), 139--157.
+\bibitem{gm} D. Gajser and B. Mohar. Minimal normal graph covers.
+\href{https://arxiv.org/abs/1601.01129}{arXiv:1601.01129}.
+\bibitem{bgm} E. Boros, V. Gurvich and M. Milani\v{c}.
+On equistable, split, CIS, and related classes of graphs.
+\href{https://arxiv.org/abs/1505.05683}{arXiv:1505.05683}.
+\bibitem{gjs} M. R. Garey, D. S. Johnson and L. Stockmeyer.
+\href{https://doi.org/10.1016/0304-3975(76)90059-1}{Some simplified NP-complete graph problems}.
+\emph{Theoret. Comput. Sci.} 1 (1976), 237--267.
+\end{thebibliography}
+\endgroup
+\end{document}

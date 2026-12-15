@@ -14,6 +14,12 @@ The left choice is **maximal** because nothing else fits. The right choice is **
 
 ## Five papers
 
+**New standalone note · 15 December 2026**
+
+[Recognizing normal graphs is NP-complete (three-page PDF)](papers/04-covers/normal-graphs.pdf) · [LaTeX source](papers/04-covers/normal-graphs.tex)
+
+This companion to Paper 04 gives a self-contained proof using a five-cycle. It also shows that the problem remains NP-complete when the independent-set family may have at most four members.
+
 | Start with a question | Read the argument | Inspect the evidence |
 |---|---|---|
 | **01** Can every greedy choice be completed? | [Perfect hypergraph matching](papers/01-matchings/README.md) · [PDF](papers/01-matchings/paper.pdf) | [Two example inputs](examples/) · [Verification](verification/README.md) |

@@ -4,6 +4,14 @@
 
 [PDF](paper.pdf) · [Series](../../README.md) · [Literature audit](../audit/README.md) · [AI contributions](../../CONTRIBUTIONS.md)
 
+## Standalone note · 15 December 2026
+
+**[Recognizing normal graphs is NP-complete](normal-graphs.pdf)** · [LaTeX source](normal-graphs.tex)
+
+The three-page note focuses on normality. It explains the graph entropy connection, derives the five-cycle constraint from one observation about disjoint edges, and gives a cover with four independent sets. The original proof below uses five. The set containing $r$ and the unshifted colour choices can be omitted because the last set already covers those choices and the two shifted sets still cover $r$ and every $b_i$.
+
+This gives a further proposed corollary. Deciding whether a normal cover exists with at most four independent sets is NP-complete even under the same diameter and clique number restrictions. The bound concerns the number of sets, irrespective of how many vertices each contains. The proof is self-contained. The earlier Lean checks cover the original reduction.
+
 ## Abstract
 
 A five-cycle forces a choice in a pair of intersecting covers. We propose NP-completeness of recognizing normal graphs even on connected graphs of diameter at most four and clique number four. A separate construction translates robust colouring into weak CIS and weak triangle tests.
